@@ -27,23 +27,22 @@ let CONFIGURATION = Configuration.release
 // Version ElCanari
 //------------------------------------------------------------------------------
 
-let VERSION_CANARI = "1.12.3"
+let VERSION_CANARI = "1.12.4"
 
 let MAC_OS_MINIMUM_VERSION = "12"
 
 let NOTES : [String] = [
-  "Construit avec Xcode 27.3 beta, Sparkle 2.10.1"
+  "Construit avec Xcode 27.3 beta 2, Sparkle 2.10.1"
 ]
 
 let BUGFIXES : [String] = [
-  "Correction des copier / coller",
-  "Correction de la taille du « Contextual Click Diameter »"
 ]
 
 let CHANGES : [String] = [
 ]
 
 let NEWS : [String] = [
+  "Prise en compte des coins arrondis dans l'exportation PDF"
 ]
 
 //------------------------------------------------------------------------------

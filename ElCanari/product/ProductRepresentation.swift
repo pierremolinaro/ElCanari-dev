@@ -26,6 +26,7 @@ struct ProductRepresentation : Codable {
   private(set) var boardWidthUnit : CanariLengthUnit // Canari Unit
   private(set) var boardHeight : CanariLength
   private(set) var boardHeightUnit : CanariLengthUnit // Canari Unit
+  private(set) var boardCornerRadius : CanariLength
   private(set) var artworkName = ""
   private(set) var roundSegments = [LayeredProductSegment] ()
   private(set) var squareSegments = [LayeredProductSegment] ()
@@ -42,12 +43,14 @@ struct ProductRepresentation : Codable {
         boardWidthUnit inBoardWidthUnit : CanariLengthUnit, // Canari Unit
         boardHeight inBoardHeight : CanariLength,
         boardHeightUnit inBoardHeightUnit : CanariLengthUnit, // Canari Unit
+        boardCornerRadius inCornerRadius : CanariLength,
         artworkName inArtworkName : String,
         layerConfiguration inLayerConfiguration : LayerConfiguration) {
     self.boardWidth = inBoardWidth
     self.boardWidthUnit = inBoardWidthUnit
     self.boardHeight = inBoardHeight
     self.boardHeightUnit = inBoardHeightUnit
+    self.boardCornerRadius = inCornerRadius
     self.artworkName = inArtworkName
     self.layerConfiguration = inLayerConfiguration
   }

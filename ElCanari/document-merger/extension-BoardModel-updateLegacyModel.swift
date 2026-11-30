@@ -55,6 +55,7 @@ extension AutoLayoutMergerDocument {
       boardWidthUnit: inLegacyBoardModel.modelWidthUnit, // Canari Unit
       boardHeight: inLegacyBoardModel.modelHeight,
       boardHeightUnit: inLegacyBoardModel.modelHeightUnit, // Canari Unit
+      boardCornerRadius: .zero,
       artworkName: inLegacyBoardModel.artworkName,
       layerConfiguration: inLegacyBoardModel.layerConfiguration
     )

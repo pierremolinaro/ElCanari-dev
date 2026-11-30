@@ -100,6 +100,7 @@ extension AutoLayoutProjectDocument {
       boardWidthUnit: self.rootObject.mRectangularBoardWidthUnit_property.propval, // Canari Unit
       boardHeight: boardBoundBox.height,
       boardHeightUnit: self.rootObject.mRectangularBoardHeightUnit_property.propval, // Canari Unit
+      boardCornerRadius: self.rootObject.mBoardCornerRadius,
       artworkName: self.rootObject.mArtworkName,
       layerConfiguration: self.rootObject.mLayerConfiguration
     )

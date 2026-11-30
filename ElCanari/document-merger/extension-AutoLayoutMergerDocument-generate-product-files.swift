@@ -148,6 +148,7 @@ extension AutoLayoutMergerDocument {
       boardWidthUnit : self.rootObject.boardWidthUnit, // Canari Unit
       boardHeight : self.rootObject.boardHeight!,
       boardHeightUnit: self.rootObject.boardHeightUnit, // Canari Unit
+      boardCornerRadius: .zero,
       artworkName: self.rootObject.mArtworkName,
       layerConfiguration: self.rootObject.mArtwork!.layerConfiguration
     )

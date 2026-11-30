@@ -86,6 +86,7 @@ extension ProductRepresentation {
     )
     let view = OffscreenView (
       frame: CanariRect (origin: .zero, size: size).ptValue,
+      cornerRadius: self.boardCornerRadius,
       strokeBezierPathes: strokeBezierPathes,
       filledBezierPathes: filledBezierPathes,
       shape: nil,

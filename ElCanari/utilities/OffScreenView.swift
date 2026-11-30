@@ -7,6 +7,7 @@
 //--------------------------------------------------------------------------------------------------
 
 import AppKit
+import CanariGeometry
 
 //--------------------------------------------------------------------------------------------------
 //   OffscreenView
@@ -14,6 +15,7 @@ import AppKit
 
 final class OffscreenView : NSView {
 
+  private let mCornerRadius : CanariLength
   private let mStrokeBezierPathes : [NSBezierPath]
   private let mFilledBezierPathes : [NSBezierPath]
   private let mGrid : PDFProductGrid
@@ -27,11 +29,13 @@ final class OffscreenView : NSView {
   // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
   init (frame inFrameRect : NSRect,
+        cornerRadius inCornerRadius : CanariLength,
         strokeBezierPathes inStrokeBezierPathes : [NSBezierPath],
         filledBezierPathes inFilledBezierPathes : [NSBezierPath],
         shape inShape : EBShape?,
         backColor inBackColor : NSColor?,
         grid inGrid : PDFProductGrid) {
+    self.mCornerRadius = inCornerRadius
     self.mStrokeBezierPathes = inStrokeBezierPathes
     self.mFilledBezierPathes = inFilledBezierPathes
     self.mGrid = inGrid
@@ -61,7 +65,12 @@ final class OffscreenView : NSView {
   //--- Back color
     if let backColor = self.mBackColor {
       backColor.setFill ()
-      NSBezierPath.fill (self.bounds)
+      let bp = NSBezierPath (
+        roundedRect: self.bounds,
+        xRadius: self.mCornerRadius.ptValue,
+        yRadius: self.mCornerRadius.ptValue
+      )
+      bp.fill ()
     }
   //--- Grid
     switch self.mGrid {
