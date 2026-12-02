@@ -28,7 +28,7 @@ final class OffscreenView : NSView {
 
   // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-  init (frame inFrameRect : NSRect,
+  init (frame inFrameRect : CanariRect,
         cornerRadius inCornerRadius : CanariLength,
         strokeBezierPathes inStrokeBezierPathes : [NSBezierPath],
         filledBezierPathes inFilledBezierPathes : [NSBezierPath],
@@ -41,7 +41,7 @@ final class OffscreenView : NSView {
     self.mGrid = inGrid
     self.mBackColor = inBackColor
     self.mShape = inShape
-    super.init (frame: inFrameRect)
+    super.init (frame: inFrameRect.ptValue)
     noteObjectAllocation (self)
   }
 

@@ -16,7 +16,7 @@ import CanariGeometry
   let origin = inFrame.origin
   let tr = CanariAffinity.translating (x: -origin.x, y: -origin.y)
   let view = OffscreenView (
-    frame: NSRect (origin: NSPoint (), size: inFrame.size.ptValue),
+    frame: CanariRect (origin: .zero, size: inFrame.size),
     cornerRadius: .zero,
     strokeBezierPathes: [],
     filledBezierPathes: [],

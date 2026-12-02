@@ -85,7 +85,7 @@ extension ProductRepresentation {
       height: self.boardHeight
     )
     let view = OffscreenView (
-      frame: CanariRect (origin: .zero, size: size).ptValue,
+      frame: CanariRect (origin: .zero, size: size), // .insetBy (dx: -BOARD_LIMIT_WIDTH, dy: -BOARD_LIMIT_WIDTH),
       cornerRadius: self.boardCornerRadius,
       strokeBezierPathes: strokeBezierPathes,
       filledBezierPathes: filledBezierPathes,
