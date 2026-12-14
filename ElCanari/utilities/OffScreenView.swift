@@ -128,7 +128,7 @@ final class OffscreenView : NSView {
       y += inGridSizeInCocoaPoints
       idx += 1
     }
-   //--- Vertical lines
+  //--- Vertical lines
     var x = inGridSizeInCocoaPoints
     idx = 1
     while x < widthPt {
