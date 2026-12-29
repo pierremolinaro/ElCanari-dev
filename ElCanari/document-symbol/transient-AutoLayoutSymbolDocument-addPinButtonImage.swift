@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutSymbolDocument_addPinButtonImage (
        _ prefs_symbolColor : NSColor
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
         let temporaryObject = SymbolPin (nil)
         temporaryObject.xName = .mil (50)

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_incorrectDocumentFileDetailedErrorMessage (
        _ self_documentFileName : String
 ) -> String {
+
 //--- START OF USER ZONE 2
         var message = ""
         if self_documentFileName.isEmpty {

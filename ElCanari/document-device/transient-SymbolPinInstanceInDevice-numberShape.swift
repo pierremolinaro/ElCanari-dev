@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolPinInstanceInDevice_numberShape (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mPadProxy_mPadName : String?,                      
        _ prefs_pinNameFont : NSFont
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     var shape = EBShape ()
     if let x = self_mType_mXNumber, let y = self_mType_mYNumber, let alignment = self_mType_mNumberHorizontalAlignment {

@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_schematicOverDisplay (
        _ self_mSelectedSheet_connectedPoints : EBShape?,    
        _ self_selectedSheetIssues : CanariIssueArray
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var shape = EBShape ()
       //--- Issues

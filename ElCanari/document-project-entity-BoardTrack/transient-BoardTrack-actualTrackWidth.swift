@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardTrack_actualTrackWidth (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mUsesCustomTrackWidth : Bool,            
        _ self_mCustomTrackWidth : CanariLength
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
         let width : CanariLength
         if self_mUsesCustomTrackWidth {

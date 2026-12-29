@@ -85,3 +85,4 @@ typealias EBComputedProperty_MarginSize   = EBEnumGenericComputedProperty <Margi
 typealias EBPreferenceProperty_MarginSize = EBEnumPreferenceProperty <MarginSize>
 
 //--------------------------------------------------------------------------------------------------
+

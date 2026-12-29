@@ -20,6 +20,7 @@ extension BoardTrack {
   // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
   func compute_trackDirectionInDegrees_property (_ inValue : CanariAngle) {
+
 //--- START OF USER ZONE 2
     let p1CanMove = self.p1CanMove ?? false
     let p2CanMove = self.p2CanMove ?? false

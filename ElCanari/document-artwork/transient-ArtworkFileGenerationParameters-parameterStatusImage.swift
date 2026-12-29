@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ArtworkFileGenerationParameters_parameterStatusImage (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_fileExtension : String,                                           
        _ self_hasNoData : Bool
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
   return (self_fileExtension.isEmpty || self_name.isEmpty)
     ? NSImage.statusError

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardText_objectDisplay (
@@ -35,6 +34,7 @@ import CanariGeometry
        _ prefs_backSideLayoutColorForBoard : NSColor,
        _ prefs_backSideLegendColorForBoard : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let (textBP, _, _, _, _) = boardText_displayInfos (
           x: self_mX,

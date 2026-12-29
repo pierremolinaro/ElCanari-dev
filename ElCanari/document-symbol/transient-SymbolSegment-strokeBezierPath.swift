@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolSegment_strokeBezierPath (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_x2 : CanariLength,                          
        _ self_y2 : CanariLength
 ) -> NSBezierPath {
+
 //--- START OF USER ZONE 2
     let bp = NSBezierPath ()
     bp.move (to: CanariPoint (x: self_x1, y: self_y1))

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_unplacedSymbolsCountString (
        _ self_unplacedSymbolsCount : Int
 ) -> String {
+
 //--- START OF USER ZONE 2
         return "+ \(self_unplacedSymbolsCount)"
 //--- END OF USER ZONE 2

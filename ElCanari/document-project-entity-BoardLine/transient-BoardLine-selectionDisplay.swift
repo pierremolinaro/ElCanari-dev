@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardLine_selectionDisplay (
@@ -23,6 +22,7 @@ import CanariGeometry
        _ self_mY2 : CanariLength,                     
        _ prefs_hiliteWidthMultipliedByTen : Int
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
       var bp = BezierPath ()
       bp.lineWidth = CanariLength.pt (prefs_hiliteWidthMultipliedByTen) / 10.0

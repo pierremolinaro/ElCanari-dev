@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolInstanceInDevice_symbolQualifiedName (
        _ self_mInstanceName : String,                                 
        _ self_mType_mTypeName : String?
 ) -> String {
+
 //--- START OF USER ZONE 2
         var qualifiedName = self_mType_mTypeName ?? "?"
         if self_mInstanceName != "" {

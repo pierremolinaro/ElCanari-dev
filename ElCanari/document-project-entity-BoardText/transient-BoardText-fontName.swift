@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardText_fontName (
        _ self_mFont_mFontName : String?
 ) -> String {
+
 //--- START OF USER ZONE 2
        return self_mFont_mFontName ?? ""
 //--- END OF USER ZONE 2

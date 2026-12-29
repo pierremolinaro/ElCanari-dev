@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageRoot_issues (
@@ -23,6 +22,7 @@ import CanariGeometry
        _ self_packageZones_yName : [any PackageZone_yName],
        _ prefs_padZoneFont : NSFont
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
      var issues = CanariIssueArray ()
    //--- collect intersecting zones

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_unplacedPackages (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_mComponents_mComponentValue : [any ComponentInProject_mComponentValue],
        _ self_mComponents_componentIsPlacedInBoard : [any ComponentInProject_componentIsPlacedInBoard]
 ) -> StringTagArray {
+
 //--- START OF USER ZONE 2
         var result = StringTagArray ()
         var idx = 0

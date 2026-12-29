@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_schematicTooltips (
        _ self_mSelectedSheet_schematicIssues : GraphicViewTooltipArray?
 ) -> GraphicViewTooltipArray {
+
 //--- START OF USER ZONE 2
         return self_mSelectedSheet_schematicIssues ?? []
 //--- END OF USER ZONE 2

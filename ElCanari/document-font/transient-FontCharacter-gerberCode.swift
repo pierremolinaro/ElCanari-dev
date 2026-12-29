@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_FontCharacter_gerberCode (
        _ self_segmentArrayForDrawing : CharacterSegmentList
 ) -> CharacterGerberCode {
+
 //--- START OF USER ZONE 2
   var elements = [CharacterGerberCodeElement] ()
   if self_segmentArrayForDrawing.code.count > 0 {

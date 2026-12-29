@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_selectionDisplay (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_isVia : Bool,                                
        _ self_location : CanariPoint
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var shape = EBShape ()
         if self_isVia {

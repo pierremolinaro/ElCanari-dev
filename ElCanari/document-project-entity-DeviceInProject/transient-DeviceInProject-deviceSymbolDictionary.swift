@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceInProject_deviceSymbolDictionary (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_mSymbols_filledBezierPath : [any DeviceSymbolInstanceInProject_filledBezierPath],
        _ self_mSymbols_strokeBezierPath : [any DeviceSymbolInstanceInProject_strokeBezierPath]
 ) -> DeviceSymbolDictionary {
+
 //--- START OF USER ZONE 2
         var pinPadDescriptorArray = [PinPadAssignmentInProject] ()
         for d in self_mPadAssignments_descriptor {

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutPackageDocument_addMasterPadButtonImage (
        _ prefs_frontSidePadColor : NSColor
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
         let temporaryObject = PackagePad (nil)
         if let displayShape = temporaryObject.objectDisplay {

@@ -16,3 +16,4 @@ typealias EBStandAloneProperty_CanariLengthUnit = EBStandAloneProperty <CanariLe
 typealias EBPreferenceProperty_CanariLengthUnit = EBPreferenceProperty <CanariLengthUnit>
 
 //--------------------------------------------------------------------------------------------------
+

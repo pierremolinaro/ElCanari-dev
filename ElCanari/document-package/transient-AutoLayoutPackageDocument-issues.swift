@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutPackageDocument_issues (
        _ root_issues : CanariIssueArray,                    
        _ self_documentFileName : String
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
        var result = CanariIssueArray ()
        if let issue = libraryDocumentFileNameIssue (self_documentFileName) {

@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceRoot_inconsistentSymbolNameSetMessage (
        _ self_mSymbolInstances_symbolQualifiedName : [any SymbolInstanceInDevice_symbolQualifiedName],
        _ self_mSymbolInstances_pinSymbolQualifiedNames : [any SymbolInstanceInDevice_pinSymbolQualifiedNames]
 ) -> String {
+
 //--- START OF USER ZONE 2
         var message = [String] ()
       //--- Check for unicity of symbol names

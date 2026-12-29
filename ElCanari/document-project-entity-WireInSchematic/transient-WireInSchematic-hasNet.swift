@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_WireInSchematic_hasNet (
        _ self_mP1_hasNet : Bool?
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return self_mP1_hasNet ?? false
 //--- END OF USER ZONE 2

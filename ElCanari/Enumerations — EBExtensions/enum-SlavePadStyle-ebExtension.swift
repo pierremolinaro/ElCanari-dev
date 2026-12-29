@@ -93,3 +93,4 @@ typealias EBComputedProperty_SlavePadStyle   = EBEnumGenericComputedProperty <Sl
 typealias EBPreferenceProperty_SlavePadStyle = EBEnumPreferenceProperty <SlavePadStyle>
 
 //--------------------------------------------------------------------------------------------------
+

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardRestrictRectangle_selectionDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_mHeight : CanariLength,                              
        _ prefs_hiliteWidthMultipliedByTen : Int
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let x = self_mX
         let y = self_mY

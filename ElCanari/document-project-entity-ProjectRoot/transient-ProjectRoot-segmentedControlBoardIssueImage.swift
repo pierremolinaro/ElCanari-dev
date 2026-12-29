@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_segmentedControlBoardIssueImage (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_boardStatusErrorCount : Int,                             
        _ self_boardStatusWarningCount : Int
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
          if self_boardStatusErrorCount > 0 {
            return NSImage.statusError

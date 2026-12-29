@@ -12,13 +12,13 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func computed_BoardTrack_trackDirectionInDegrees (
        _ self_mConnectorP1_location : CanariPoint?,          
        _ self_mConnectorP2_location : CanariPoint?
 ) -> CanariAngle {
+
 //--- START OF USER ZONE 2
     var direction = CanariAngle.zero
     if let p1 = self_mConnectorP1_location, let p2 = self_mConnectorP2_location {

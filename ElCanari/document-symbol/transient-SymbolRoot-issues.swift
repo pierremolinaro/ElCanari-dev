@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolRoot_issues (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_symbolPins_xPin : [any SymbolPin_xPin],
        _ self_symbolPins_yPin : [any SymbolPin_yPin]
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
     //--- Inventory of all pin locations, with their occurrence count
       var pinLocationDict = [CanariPoint : Int] ()

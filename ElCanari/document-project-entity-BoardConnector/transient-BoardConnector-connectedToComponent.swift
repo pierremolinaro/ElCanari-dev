@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_connectedToComponent (
        _ self_mComponent_none : Bool
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return !self_mComponent_none
 //--- END OF USER ZONE 2

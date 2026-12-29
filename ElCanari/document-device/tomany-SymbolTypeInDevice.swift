@@ -846,3 +846,4 @@ class StoredArrayOf_SymbolTypeInDevice : StandAloneArrayOf_SymbolTypeInDevice, E
 
 //--------------------------------------------------------------------------------------------------
 
+

@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_boardLimitsGridStepMultipliedByDisplayFactor (
        _ self_mBoardLimitsGridStep : CanariLength,                                  
        _ self_mBoardLimitsGridDisplayFactor : Int
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
         return self_mBoardLimitsGridStep * self_mBoardLimitsGridDisplayFactor
 //--- END OF USER ZONE 2

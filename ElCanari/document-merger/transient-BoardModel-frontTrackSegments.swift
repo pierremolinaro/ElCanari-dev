@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_frontTrackSegments (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_frontTracks_width : [any SegmentEntity_width],
        _ self_frontTracks_endStyle : [any SegmentEntity_endStyle]
 ) -> MergerSegmentArray {
+
 //--- START OF USER ZONE 2
   var segmentArray = [CanariSegment] ()
   var idx = 0

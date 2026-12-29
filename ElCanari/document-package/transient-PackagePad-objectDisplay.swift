@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackagePad_objectDisplay (
@@ -28,6 +27,7 @@ import CanariGeometry
        _ prefs_backSidePadColor : NSColor,          
        _ prefs_displayPackageBackSidePads : Bool
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     var bp = BezierPath.pad (
       centerX: self_xCenter,

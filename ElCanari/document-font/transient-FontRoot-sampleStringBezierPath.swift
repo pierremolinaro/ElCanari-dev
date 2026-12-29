@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_FontRoot_sampleStringBezierPath (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ prefs_sampleString : String,                      
        _ prefs_sampleStringSize : Double
 ) -> NSBezierPath {
+
 //--- START OF USER ZONE 2
   func toCocoa (_ value : Int) -> CGFloat {
     return CGFloat (value) * CGFloat (prefs_sampleStringSize) / CGFloat (self_nominalSize)

@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PadProxyInDevice_isConnected (
        _ self_mIsNC : Bool,                             
        _ self_mPinInstance_none : Bool
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return self_mIsNC || !self_mPinInstance_none
 //--- END OF USER ZONE 2

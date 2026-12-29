@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_interiorBoundBox (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mRectangularBoardHeight : CanariLength,   
        _ self_mBoardClearance : CanariLength
 ) -> CanariRect {
+
 //--- START OF USER ZONE 2
         switch self_mBoardShape {
         case .bezierPathes :

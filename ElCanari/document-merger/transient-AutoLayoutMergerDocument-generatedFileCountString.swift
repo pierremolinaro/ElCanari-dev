@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutMergerDocument_generatedFileCountString (
        _ self_mDataController_sortedArray_count : Int
 ) -> String {
+
 //--- START OF USER ZONE 2
        var s : String
         if 0 == self_mDataController_sortedArray_count {

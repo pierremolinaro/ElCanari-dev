@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardImage_boardImageCodeDescriptor (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_mHorizontalFlip : Bool,                          
        _ self_mVerticalFlip : Bool
 ) -> BoardImageDescriptor {
+
 //--- START OF USER ZONE 2
         return BoardImageDescriptor (
           imageData: self_mImageData,

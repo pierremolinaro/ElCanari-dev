@@ -85,3 +85,4 @@ typealias EBComputedProperty_BoardTextVerticalAlignment   = EBEnumGenericCompute
 typealias EBPreferenceProperty_BoardTextVerticalAlignment = EBEnumPreferenceProperty <BoardTextVerticalAlignment>
 
 //--------------------------------------------------------------------------------------------------
+

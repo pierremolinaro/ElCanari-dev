@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_schematicWarningCount (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_netWarningCount : Int,                         
        _ self_mSheets_schematicConnexionWarnings : [any SheetInProject_schematicConnexionWarnings]
 ) -> Int {
+
 //--- START OF USER ZONE 2
         var connectionWarningCount = self_unplacedSymbols.count + self_netWarningCount
         for sheet in self_mSheets_schematicConnexionWarnings {

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PointInSchematic_netInfoForPoint (
@@ -25,6 +24,7 @@ import CanariGeometry
        _ self_location : CanariPoint,                       
        _ self_mSheet_sheetDescriptor : SchematicSheetDescriptor?
 ) -> NetInfoPoint {
+
 //--- START OF USER ZONE 2
       //--- Wires
         var wireIndexSet = Set <Int> ()

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_placementInSchematic (
        _ self_mSymbols_symbolInSchematic : [any ComponentSymbolInProject_symbolInSchematic]
 ) -> String {
+
 //--- START OF USER ZONE 2
         var placedCount = 0
         for symbol in self_mSymbols_symbolInSchematic {

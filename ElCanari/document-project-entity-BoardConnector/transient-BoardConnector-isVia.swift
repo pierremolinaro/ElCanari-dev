@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_isVia (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mTracksP2_mSide : [any BoardTrack_mSide],
        _ self_mComponent_none : Bool
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         var isVia = self_mComponent_none
         if isVia {

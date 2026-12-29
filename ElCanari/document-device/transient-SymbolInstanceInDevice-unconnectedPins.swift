@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolInstanceInDevice_unconnectedPins (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mPinInstances_isConnected : [any SymbolPinInstanceInDevice_isConnected],
        _ self_mInstanceName : String
 ) -> UnconnectedSymbolPinsInDevice {
+
 //--- START OF USER ZONE 2
         var usp = UnconnectedSymbolPinsInDevice ()
         var idx = 0

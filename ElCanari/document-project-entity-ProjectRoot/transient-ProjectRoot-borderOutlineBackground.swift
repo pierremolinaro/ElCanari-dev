@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_borderOutlineBackground (
@@ -24,6 +23,7 @@ import CanariGeometry
        _ self_mBoardClearance : CanariLength,                  
        _ prefs_boardClearanceColorForBoard : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var outlinePath = BezierPath ()
         var bp = BezierPath ()

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceInProject_deviceComponentCountString (
        _ self_mComponents_count : Int
 ) -> String {
+
 //--- START OF USER ZONE 2
        return "\(self_mComponents_count)"
 //--- END OF USER ZONE 2

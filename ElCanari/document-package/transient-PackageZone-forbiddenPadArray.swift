@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageZone_forbiddenPadArray (
        _ self_forbiddenPadNumbers_padNumber : [any ForbiddenPadNumber_padNumber]
 ) -> StringArray {
+
 //--- START OF USER ZONE 2
     var padNumberSet = Set <Int> ()
     for f in self_forbiddenPadNumbers_padNumber {

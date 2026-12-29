@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_schematicBackgroundDisplay (
@@ -28,6 +27,7 @@ import CanariGeometry
        _ prefs_schematicBackColor : NSColor,                      
        _ prefs_schematicFrameColor : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let vMarks = self_sheetGeometry.verticalDivisions
         let hMarks = self_sheetGeometry.horizontalDivisions

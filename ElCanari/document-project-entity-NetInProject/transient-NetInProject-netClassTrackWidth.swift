@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_NetInProject_netClassTrackWidth (
        _ self_mNetClass_mTrackWidth : CanariLength?
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
         return self_mNetClass_mTrackWidth ?? .zero
 //--- END OF USER ZONE 2

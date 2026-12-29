@@ -581,3 +581,4 @@ class StoredArrayOf_WireInSchematic : StandAloneArrayOf_WireInSchematic, EBSigna
 
 //--------------------------------------------------------------------------------------------------
 
+

@@ -131,7 +131,6 @@ fileprivate func computeSubnets (_ inWarnsExactlyOneLabel : Bool,
 }
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_NetClassInProject_netsDescription (
@@ -142,6 +141,7 @@ fileprivate func computeSubnets (_ inWarnsExactlyOneLabel : Bool,
        _ self_mNets_mWarnsExactlyOneLabel : [any NetInProject_mWarnsExactlyOneLabel],
        _ self_mNetClassName : String
 ) -> NetInfoArray {
+
 //--- START OF USER ZONE 2
         var array = NetInfoArray ()
         var idx = 0

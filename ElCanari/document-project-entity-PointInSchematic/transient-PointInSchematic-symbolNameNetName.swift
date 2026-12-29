@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PointInSchematic_symbolNameNetName (
        _ self_mSymbolPinName : String,                        
        _ self_netName : String
 ) -> TwoStrings {
+
 //--- START OF USER ZONE 2
         return TwoStrings (left: self_mSymbolPinName, right: self_netName)
 //--- END OF USER ZONE 2

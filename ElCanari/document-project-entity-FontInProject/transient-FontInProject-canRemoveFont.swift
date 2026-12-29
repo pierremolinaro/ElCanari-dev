@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_FontInProject_canRemoveFont (
        _ self_mComponentNames_count : Int,             
        _ self_mComponentValues_count : Int
 ) -> Bool {
+
 //--- START OF USER ZONE 2
   return (self_mComponentNames_count + self_mComponentValues_count) == 0
 //--- END OF USER ZONE 2

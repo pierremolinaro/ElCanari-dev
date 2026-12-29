@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SegmentForFontCharacter_selectionDisplay (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_x2 : Int,                                             
        _ self_y2 : Int
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
    return EBShape ()
 //--- END OF USER ZONE 2

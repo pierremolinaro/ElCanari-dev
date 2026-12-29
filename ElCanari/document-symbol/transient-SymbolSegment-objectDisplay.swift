@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolSegment_objectDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ prefs_symbolColor : NSColor,                  
        _ prefs_symbolDrawingWidthMultipliedByTen : Int
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     var bp = BezierPath ()
     bp.move (to: CanariPoint (x: self_x1, y: self_y1))

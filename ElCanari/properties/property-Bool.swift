@@ -16,3 +16,4 @@ typealias EBStandAloneProperty_Bool = EBStandAloneProperty <Bool>
 typealias EBPreferenceProperty_Bool = EBPreferenceProperty <Bool>
 
 //--------------------------------------------------------------------------------------------------
+

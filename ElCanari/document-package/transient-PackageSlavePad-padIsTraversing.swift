@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageSlavePad_padIsTraversing (
        _ self_padStyle : SlavePadStyle
 ) -> Bool {
+
 //--- START OF USER ZONE 2
   return self_padStyle == .traversing
 //--- END OF USER ZONE 2

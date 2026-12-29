@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_NetClassInProject_canRemove (
        _ self_mNets_count : Int
 ) -> Bool {
+
 //--- START OF USER ZONE 2
        return self_mNets_count == 0
 //--- END OF USER ZONE 2

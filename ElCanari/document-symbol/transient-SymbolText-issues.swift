@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolText_issues (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_y : CanariLength,              
        _ self_text : String
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
   var issues = [CanariIssue] ()
   if (self_x.cuValue % SYMBOL_GRID_LENGTH.cuValue) != 0 {

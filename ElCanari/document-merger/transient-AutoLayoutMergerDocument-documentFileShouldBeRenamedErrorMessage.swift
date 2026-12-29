@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutMergerDocument_documentFileShouldBeRenamedErrorMessage (
        _ self_documentFileName : String
 ) -> String {
+
 //--- START OF USER ZONE 2
       if self_documentFileName.isEmpty {
         return "Document is unnamed"

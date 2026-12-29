@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardObject_errorOrWarningIssueSize (
        _ self_mRoot_mErrorOrWarningIssueSize : Double?
 ) -> Double {
+
 //--- START OF USER ZONE 2
         return self_mRoot_mErrorOrWarningIssueSize ?? 250.0
 //--- END OF USER ZONE 2

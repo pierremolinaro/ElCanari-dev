@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageInDevice_selectionDisplay (
@@ -29,6 +28,7 @@ import CanariGeometry
        _ self_mX : CanariLength,                            
        _ self_mY : CanariLength
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     //--- Back side pad
       var packageShape = EBShape ()

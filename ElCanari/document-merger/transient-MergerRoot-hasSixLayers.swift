@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerRoot_hasSixLayers (
        _ self_mArtwork_hasSixLayers : Bool?
 ) -> Bool {
+
 //--- START OF USER ZONE 2
        return self_mArtwork_hasSixLayers ?? false
 //--- END OF USER ZONE 2

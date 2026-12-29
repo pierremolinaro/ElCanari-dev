@@ -906,3 +906,4 @@ class StoredArrayOf_SymbolPin : StandAloneArrayOf_SymbolPin, EBSignatureObserver
 
 //--------------------------------------------------------------------------------------------------
 
+

@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceRoot_embeddedLibraryAttentionImage (
        _ self_mPackages_mFileSystemStatusRequiresAttentionForPackageInDevice : [any PackageInDevice_mFileSystemStatusRequiresAttentionForPackageInDevice],
        _ self_mSymbolTypes_mFileSystemStatusRequiresAttentionForSymbolTypeInDevice : [any SymbolTypeInDevice_mFileSystemStatusRequiresAttentionForSymbolTypeInDevice]
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
          var result = false
          var idx = 0

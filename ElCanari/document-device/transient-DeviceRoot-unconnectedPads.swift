@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceRoot_unconnectedPads (
        _ self_mPadProxies_mPadName : [any PadProxyInDevice_mPadName],
        _ self_mPadProxies_isConnected : [any PadProxyInDevice_isConnected]
 ) -> StringArray {
+
 //--- START OF USER ZONE 2
         var array = [String] ()
         var idx = 0

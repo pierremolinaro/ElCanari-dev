@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_NCInSchematic_objectDisplay (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mPoint_symbolRotation : QuadrantRotation?,
        _ prefs_pinNameFont : NSFont
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var point = self_mPoint_location!
         let ncRotation = self_mOrientation + (self_mPoint_symbolRotation ?? .rotation0)

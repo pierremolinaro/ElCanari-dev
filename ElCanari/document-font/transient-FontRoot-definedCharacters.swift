@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_FontRoot_definedCharacters (
        _ self_characters_codePoint : [any FontCharacter_codePoint]
 ) -> DefinedCharactersInDevice {
+
 //--- START OF USER ZONE 2
    var definedCharacterSet = Set <Int> ()
    for char in self_characters_codePoint {

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_signatureForERCChecking (
        _ self_mSlavePadsShouldBeRouted : Bool
 ) -> UInt32 {
+
 //--- START OF USER ZONE 2
         return self_mSlavePadsShouldBeRouted ? 1 : 0
 //--- END OF USER ZONE 2

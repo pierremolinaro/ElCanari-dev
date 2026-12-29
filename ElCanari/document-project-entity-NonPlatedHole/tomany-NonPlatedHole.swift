@@ -614,3 +614,4 @@ final class TransientArrayOfSuperOf_NonPlatedHole <SUPER : EBManagedObject> : Re
 
 //--------------------------------------------------------------------------------------------------
 
+

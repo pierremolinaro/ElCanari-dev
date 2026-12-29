@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SchematicObject_sheetDescriptor (
        _ self_mSheet_sheetDescriptor : SchematicSheetDescriptor?
 ) -> SchematicSheetDescriptor {
+
 //--- START OF USER ZONE 2
         return self_mSheet_sheetDescriptor!
 //--- END OF USER ZONE 2

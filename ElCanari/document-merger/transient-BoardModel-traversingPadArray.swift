@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_traversingPadArray (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_traversingPads_shape : [any BoardModelPad_shape],
        _ self_traversingPads_rotation : [any BoardModelPad_rotation]
 ) -> MergerPadArray {
+
 //--- START OF USER ZONE 2
     var padArray = [MergerPad] ()
     var idx = 0

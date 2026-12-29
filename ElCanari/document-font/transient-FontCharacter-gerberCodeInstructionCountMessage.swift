@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_FontCharacter_gerberCodeInstructionCountMessage (
        _ self_gerberCode : CharacterGerberCode
 ) -> String {
+
 //--- START OF USER ZONE 2
    let result : String
    let n = self_gerberCode.code.count

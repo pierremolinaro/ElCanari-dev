@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_unplacedSymbolsSegmentImage (
        _ self_unplacedSymbolsCount : Int
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
          return (self_unplacedSymbolsCount == 0) ? NSImage () : NSImage.statusWarning
 //--- END OF USER ZONE 2

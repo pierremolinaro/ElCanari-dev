@@ -93,3 +93,4 @@ typealias EBComputedProperty_BoardImageDisplay   = EBEnumGenericComputedProperty
 typealias EBPreferenceProperty_BoardImageDisplay = EBEnumPreferenceProperty <BoardImageDisplay>
 
 //--------------------------------------------------------------------------------------------------
+

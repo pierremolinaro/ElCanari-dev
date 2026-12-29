@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutPackageDocument_addBezierButtonImage (
        _ prefs_packageColor : NSColor
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
         let temporaryObject = PackageBezier (nil)
         if let displayShape = temporaryObject.objectDisplay {

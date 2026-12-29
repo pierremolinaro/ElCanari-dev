@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutPackageDocument_segmentedControlPackageIssueImage (
        _ self_issues : CanariIssueArray
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
          if self_issues.count > 0 {
            return NSImage.statusError

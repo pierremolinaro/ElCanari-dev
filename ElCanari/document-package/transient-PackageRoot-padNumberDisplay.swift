@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageRoot_padNumberDisplay (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_packagePads_padNumberDisplay : [any PackagePad_padNumberDisplay],
        _ self_packageSlavePads_padNumberDisplay : [any PackageSlavePad_padNumberDisplay]
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
    var shape = EBShape ()
    if prefs_showPadNumber {

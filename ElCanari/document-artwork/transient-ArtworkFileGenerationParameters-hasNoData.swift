@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ArtworkFileGenerationParameters_hasNoData (
@@ -43,6 +42,7 @@ import CanariGeometry
        _ self_drawQRCodesTopSide : Bool,                             
        _ self_drawQRCodesBottomSide : Bool
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         var hasNoData = true
         if let layerConfiguration = self_mArtwork_layerConfiguration {

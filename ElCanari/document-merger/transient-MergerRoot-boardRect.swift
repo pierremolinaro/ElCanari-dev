@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerRoot_boardRect (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_boardManualHeight : CanariLength, 
        _ self_boardInstances_instanceRect : [any MergerBoardInstance_instanceRect]
 ) -> CanariRect {
+
 //--- START OF USER ZONE 2
     if self_automaticBoardSize {
       var r = CanariRect.empty // Empty rect

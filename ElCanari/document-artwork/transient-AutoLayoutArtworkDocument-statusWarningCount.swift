@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutArtworkDocument_statusWarningCount (
        _ root_fileGenerationParameterArray_fileExtension : [any ArtworkFileGenerationParameters_fileExtension],
        _ root_fileGenerationParameterArray_hasNoData : [any ArtworkFileGenerationParameters_hasNoData]
 ) -> Int {
+
 //--- START OF USER ZONE 2
         let n = root_fileGenerationParameterArray_fileExtension.count
         var warningCount = 0

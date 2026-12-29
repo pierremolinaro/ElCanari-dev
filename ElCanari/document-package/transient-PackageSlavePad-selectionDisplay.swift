@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageSlavePad_selectionDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_height : CanariLength,                        
        _ self_padShape : PadShape
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     let xCenter = self_xCenter
     let yCenter = self_yCenter

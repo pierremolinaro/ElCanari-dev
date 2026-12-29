@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_unplacedSymbols (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_mSymbols_mSymbolTypeName : [any ComponentSymbolInProject_mSymbolTypeName],
        _ self_mComponentValue : String
 ) -> StringTagArray {
+
 //--- START OF USER ZONE 2
         var result = StringTagArray ()
         var idx = 0

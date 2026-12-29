@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_selectedSheetIssues (
        _ self_mSelectedSheet_issues : CanariIssueArray?
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
         return self_mSelectedSheet_issues ?? []
 //--- END OF USER ZONE 2

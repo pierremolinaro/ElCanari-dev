@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_unplacedPackagesMessageString (
        _ self_unplacedPackageCount : Int
 ) -> String {
+
 //--- START OF USER ZONE 2
         if self_unplacedPackageCount == 0 {
           return "No Package to Insert"

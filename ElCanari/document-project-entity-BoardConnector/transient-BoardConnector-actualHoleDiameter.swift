@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_actualHoleDiameter (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mUsesCustomHoleDiameter : Bool,                
        _ self_mCustomHoleDiameter : CanariLength
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
        return self_mUsesCustomHoleDiameter ? self_mCustomHoleDiameter : self_viaDefaultHoleDiameter
 //--- END OF USER ZONE 2

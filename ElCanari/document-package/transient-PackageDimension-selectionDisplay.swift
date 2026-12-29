@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageDimension_selectionDisplay (
@@ -31,6 +30,7 @@ import CanariGeometry
        _ prefs_dimensionFont : NSFont,                       
        _ self_PackageObject_knobSize : Double
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
   let p1 = CanariPoint (x: self_x1, y: self_y1)
   let p2 = CanariPoint (x: self_x2, y: self_y2)

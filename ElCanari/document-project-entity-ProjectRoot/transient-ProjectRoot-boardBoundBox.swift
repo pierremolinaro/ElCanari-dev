@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_boardBoundBox (
        _ self_interiorBoundBox : CanariRect,         
        _ self_mBoardClearance : CanariLength
 ) -> CanariRect {
+
 //--- START OF USER ZONE 2
         let extend = -self_mBoardClearance // - self_mBoardLimitsWidth
         return self_interiorBoundBox.insetBy (dx: extend, dy: extend)

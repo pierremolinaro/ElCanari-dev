@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PointInSchematic_isConnected (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mWiresP2s_count : Int,                    
        _ self_mLabels_count : Int
 ) -> Bool {
+
 //--- START OF USER ZONE 2
        let symbolCount = self_mSymbol_none ? 0 : 1
        return !self_mNC_none || ((symbolCount + self_mWiresP1s_count + self_mWiresP2s_count + self_mLabels_count) > 1)

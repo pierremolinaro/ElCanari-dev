@@ -649,3 +649,4 @@ final class TransientArrayOfSuperOf_PackageSegment <SUPER : EBManagedObject> : R
 
 //--------------------------------------------------------------------------------------------------
 
+

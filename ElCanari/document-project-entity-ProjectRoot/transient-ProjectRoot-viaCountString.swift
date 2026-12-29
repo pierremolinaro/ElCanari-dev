@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_viaCountString (
        _ self_mBoardObjects_isVia : [any BoardObject_isVia]
 ) -> String {
+
 //--- START OF USER ZONE 2
         var viaCount = 0
         for object in self_mBoardObjects_isVia {

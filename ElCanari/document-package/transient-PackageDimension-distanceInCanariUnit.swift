@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageDimension_distanceInCanariUnit (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_x2 : CanariLength,                                 
        _ self_y2 : CanariLength
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
   let dx = Double ((self_x1 - self_x2).cuValue)
   let dy = Double ((self_y1 - self_y2).cuValue)

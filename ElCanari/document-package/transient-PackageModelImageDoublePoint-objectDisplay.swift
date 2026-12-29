@@ -12,7 +12,6 @@ import CanariGeometry
 let IMAGE_MODEL_POINT_CIRCLE_LINE_WIDTH = CanariLength.pt (2.0)
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageModelImageDoublePoint_objectDisplay (
@@ -25,6 +24,7 @@ let IMAGE_MODEL_POINT_CIRCLE_LINE_WIDTH = CanariLength.pt (2.0)
        _ self_mRoot_mModelPointsCircleRadius : Int?,                  
        _ self_mRoot_mPointsAreLocked : Bool?
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
   var shape = EBShape ()
   let firstPointRadiusInCocoaUnit = CanariLength.pt (self_mRoot_mModelPointsCircleRadius ?? 10)

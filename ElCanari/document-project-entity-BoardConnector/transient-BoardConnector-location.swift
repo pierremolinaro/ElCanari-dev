@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_location (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_mX : CanariLength,                   
        _ self_mY : CanariLength
 ) -> CanariPoint {
+
 //--- START OF USER ZONE 2
         if let descriptor : ComponentPadDescriptor = self_mComponent_componentPadDictionary? [self_mComponentPadName],
                self_mPadIndex < descriptor.pads.count {

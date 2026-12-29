@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_NetInProject_wireColor (
        _ self_mNetClass_mNetClassColor : NSColor?
 ) -> NSColor {
+
 //--- START OF USER ZONE 2
         return self_mNetClass_mNetClassColor ?? .black
 //--- END OF USER ZONE 2

@@ -12,13 +12,13 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PointInSchematic_connectedPoints (
        _ self_location : CanariPoint,                       
        _ self_isConnected : Bool
 ) -> CanariPointArray {
+
 //--- START OF USER ZONE 2
          var array = CanariPointArray ()
          if self_isConnected {

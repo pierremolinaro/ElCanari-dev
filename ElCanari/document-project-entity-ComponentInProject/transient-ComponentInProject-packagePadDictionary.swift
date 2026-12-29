@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_packagePadDictionary (
        _ self_mSelectedPackage_packagePadDictionary : PackageMasterPadDictionary?
 ) -> PackageMasterPadDictionary {
+
 //--- START OF USER ZONE 2
         return self_mSelectedPackage_packagePadDictionary ?? PackageMasterPadDictionary ()
 //--- END OF USER ZONE 2

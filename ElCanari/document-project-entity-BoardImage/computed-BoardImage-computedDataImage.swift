@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func computed_BoardImage_computedDataImage (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mScale : Double,                         
        _ self_mImageDisplay : BoardImageDisplay
 ) -> Data {
+
 //--- START OF USER ZONE 2
         switch self_mImageDisplay {
         case .original :

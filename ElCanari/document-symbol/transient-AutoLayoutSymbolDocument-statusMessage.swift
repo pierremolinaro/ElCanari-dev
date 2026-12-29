@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutSymbolDocument_statusMessage (
        _ self_symbolIssues : CanariIssueArray
 ) -> String {
+
 //--- START OF USER ZONE 2
   var s = "No error, no warning"
   if self_symbolIssues.count > 0 {

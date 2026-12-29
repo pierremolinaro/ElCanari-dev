@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardTrack_trackCanRotate (
        _ self_p1CanMove : Bool,                      
        _ self_p2CanMove : Bool
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return self_p1CanMove || self_p2CanMove
 //--- END OF USER ZONE 2

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_NonPlatedHole_objectDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_mHeight : CanariLength,                  
        _ self_mRotation : CanariAngle
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let af = CanariAffinity.translating (x: self_mX, y: self_mY).rotating (by: self_mRotation)
         var shape = EBShape ()

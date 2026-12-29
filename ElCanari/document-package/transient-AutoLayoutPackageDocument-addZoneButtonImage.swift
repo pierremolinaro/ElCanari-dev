@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutPackageDocument_addZoneButtonImage (
        _ prefs_padZoneColor : NSColor
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
         var bp = BezierPath (rect: CanariRect (left: .zero, bottom: .zero, width: .pt (16), height: .pt (16)))
         bp.lineWidth = CanariLength.pt (1.0)

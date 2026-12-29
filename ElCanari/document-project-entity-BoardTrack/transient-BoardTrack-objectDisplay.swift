@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardTrack_objectDisplay (
@@ -39,6 +38,7 @@ import CanariGeometry
        _ self_actualTrackWidth : CanariLength,      
        _ self_mSide : TrackSide
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
        var shape = EBShape ()
        if let p1 = self_mConnectorP1_location, let p2 = self_mConnectorP2_location {

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolSolidRect_selectionDisplay (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_width : CanariLength,                         
        _ self_height : CanariLength
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
   let x = self_x
   let y = self_y

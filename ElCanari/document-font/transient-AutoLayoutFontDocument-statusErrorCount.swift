@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutFontDocument_statusErrorCount (
        _ root_issues : CanariIssueArray
 ) -> Int {
+
 //--- START OF USER ZONE 2
         return root_issues.errorCount
 //--- END OF USER ZONE 2

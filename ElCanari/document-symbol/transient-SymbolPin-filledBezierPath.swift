@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolPin_filledBezierPath (
        _ self_xPin : CanariLength,                    
        _ self_yPin : CanariLength
 ) -> NSBezierPath {
+
 //--- START OF USER ZONE 2
     let pinRect = CanariRect (
       left: self_xPin - SYMBOL_GRID_LENGTH,

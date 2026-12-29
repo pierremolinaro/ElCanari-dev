@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutDeviceDocument_hasUnconnectedPin (
        _ root_unconnectedPins : UnconnectedSymbolPinsInDevice
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return root_unconnectedPins.count > 0
 //--- END OF USER ZONE 2

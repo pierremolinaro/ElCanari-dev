@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_selectionDisplay (
@@ -48,6 +47,7 @@ import CanariGeometry
        _ prefs_hiliteWidthMultipliedByTen : Int,               
        _ prefs_mShowComponentRotationKnobInBoard : Bool
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
       let lineWidth = CanariLength.pt (prefs_hiliteWidthMultipliedByTen) / 10.0
       let absoluteCenter = CanariPoint (x: self_mX, y: self_mY)

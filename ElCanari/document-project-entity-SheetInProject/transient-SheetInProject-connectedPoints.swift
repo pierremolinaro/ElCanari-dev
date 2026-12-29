@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SheetInProject_connectedPoints (
        _ prefs_connectionColorForSchematic : NSColor,     
        _ self_mPoints_connectedPoints : [any PointInSchematic_connectedPoints]
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var bp = BezierPath ()
         for object in self_mPoints_connectedPoints {

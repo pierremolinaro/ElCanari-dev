@@ -93,3 +93,4 @@ typealias EBComputedProperty_BoardQRCodeLayer   = EBEnumGenericComputedProperty 
 typealias EBPreferenceProperty_BoardQRCodeLayer = EBEnumPreferenceProperty <BoardQRCodeLayer>
 
 //--------------------------------------------------------------------------------------------------
+

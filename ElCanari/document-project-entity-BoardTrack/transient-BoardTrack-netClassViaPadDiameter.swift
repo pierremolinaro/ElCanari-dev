@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardTrack_netClassViaPadDiameter (
        _ self_mNet_netClassViaPadDiameter : CanariLength?
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
         return self_mNet_netClassViaPadDiameter ?? .zero
 //--- END OF USER ZONE 2

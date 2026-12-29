@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageRoot_hasModelImage (
        _ self_mModelImageData : Data
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return self_mModelImageData.count != 0
 //--- END OF USER ZONE 2

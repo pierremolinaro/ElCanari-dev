@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardText_selectionDisplay (
@@ -34,6 +33,7 @@ import CanariGeometry
        _ prefs_hiliteWidthMultipliedByTen : Int,      
        _ prefs_mShowTextRotationKnobInBoard : Bool
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let (textBP, frameBP, origin, rotationKnob, _) = boardText_displayInfos (
           x: self_mX,

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BorderCurve_isLine (
        _ self_mShape : BorderCurveShape
 ) -> Bool {
+
 //--- START OF USER ZONE 2
        return self_mShape == .line
 //--- END OF USER ZONE 2

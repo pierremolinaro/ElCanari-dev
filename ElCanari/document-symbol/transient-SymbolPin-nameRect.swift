@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolPin_nameRect (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_nameHorizontalAlignment : HorizontalAlignment,
        _ prefs_pinNameFont : NSFont
 ) -> NSRect {
+
 //--- START OF USER ZONE 2
     var nameOrigin = NSPoint (x: self_xName.ptValue, y: self_yName.ptValue)
     let displayName = (self_name.isEmpty) ? "?" : self_name

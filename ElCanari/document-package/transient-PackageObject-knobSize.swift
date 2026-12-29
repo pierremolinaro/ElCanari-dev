@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageObject_knobSize (
        _ self_mRoot_knobSizeMultpliedByTen : Int?
 ) -> Double {
+
 //--- START OF USER ZONE 2
          return Double (self_mRoot_knobSizeMultpliedByTen ?? 10) / 10.0
 //--- END OF USER ZONE 2

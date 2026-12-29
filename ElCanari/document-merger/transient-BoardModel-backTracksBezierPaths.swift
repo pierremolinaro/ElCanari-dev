@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_backTracksBezierPaths (
        _ self_backTrackSegments : MergerSegmentArray
 ) -> BezierPathArray {
+
 //--- START OF USER ZONE 2
         return self_backTrackSegments.bezierPathArray ()
 //--- END OF USER ZONE 2

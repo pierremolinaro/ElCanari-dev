@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DevicePackageInProject_packagePadDictionary (
        _ self_mMasterPads_descriptor : [any DeviceMasterPadInProject_descriptor]
 ) -> PackageMasterPadDictionary {
+
 //--- START OF USER ZONE 2
         var result = PackageMasterPadDictionary ()
         for masterPad in self_mMasterPads_descriptor {

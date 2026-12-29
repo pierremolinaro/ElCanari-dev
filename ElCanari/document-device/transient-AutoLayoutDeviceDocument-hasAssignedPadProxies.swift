@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutDeviceDocument_hasAssignedPadProxies (
        _ root_assignedPadProxies : AssignedPadProxiesInDevice
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return root_assignedPadProxies.count > 0
 //--- END OF USER ZONE 2

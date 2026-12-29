@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceSlavePadInProject_descriptor (
@@ -25,6 +24,7 @@ import CanariGeometry
        _ self_mShape : PadShape,                              
        _ self_mStyle : SlavePadStyle
 ) -> SlavePadDescriptor {
+
 //--- START OF USER ZONE 2
         return SlavePadDescriptor (
           center: CanariPoint (x: self_mCenterX, y: self_mCenterY),

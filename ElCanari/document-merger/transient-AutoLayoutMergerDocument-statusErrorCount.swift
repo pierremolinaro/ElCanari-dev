@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutMergerDocument_statusErrorCount (
        _ self_issues : CanariIssueArray,                             
        _ self_modelVersionErrorMessage : String
 ) -> Int {
+
 //--- START OF USER ZONE 2
         var errorCount = self_issues.errorCount
         if !self_modelVersionErrorMessage.isEmpty {

@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_boardOutlineOverDisplay (
        _ self_rastnetShape : EBShape,                                        
        _ root_boardIssues : CanariIssueArray
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var shape = self_rastnetShape
         for issue in root_boardIssues {

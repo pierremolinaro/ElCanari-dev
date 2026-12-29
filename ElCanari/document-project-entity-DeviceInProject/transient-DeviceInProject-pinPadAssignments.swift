@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceInProject_pinPadAssignments (
        _ self_mPadAssignments_pinPadAssignment : [any DevicePadAssignmentInProject_pinPadAssignment]
 ) -> ThreeStringArray {
+
 //--- START OF USER ZONE 2
         var result = ThreeStringArray ()
         for p in self_mPadAssignments_pinPadAssignment {

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceRoot_issues (
@@ -27,6 +26,7 @@ import CanariGeometry
        _ self_mSymbolTypes_mTypeName : [any SymbolTypeInDevice_mTypeName],
        _ self_mSymbolTypes_instanceCount : [any SymbolTypeInDevice_instanceCount]
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
        var issues = [CanariIssue] ()
        if self_mTitle.isEmpty {

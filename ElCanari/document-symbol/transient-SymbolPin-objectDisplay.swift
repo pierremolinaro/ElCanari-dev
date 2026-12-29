@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolPin_objectDisplay (
@@ -28,6 +27,7 @@ import CanariGeometry
        _ prefs_symbolColor : NSColor,              
        _ prefs_pinNameFont : NSFont
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     var shape = EBShape ()
   //--- Pin

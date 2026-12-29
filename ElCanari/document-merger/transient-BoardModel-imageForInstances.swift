@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_imageForInstances (
@@ -97,6 +96,7 @@ import CanariGeometry
        _ prefs_mergerBoardViewDisplayBackPackages : Bool,
        _ prefs_mergerColorBackPackages : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
   var shapes = EBShape ()
 //--- Background

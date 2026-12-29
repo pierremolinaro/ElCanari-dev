@@ -93,3 +93,4 @@ typealias EBComputedProperty_AutorouterSnapAngle   = EBEnumGenericComputedProper
 typealias EBPreferenceProperty_AutorouterSnapAngle = EBEnumPreferenceProperty <AutorouterSnapAngle>
 
 //--------------------------------------------------------------------------------------------------
+

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutPackageDocument_addArcButtonImage (
        _ prefs_packageColor : NSColor
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
         let temporaryObject = PackageArc (nil)
         if let displayShape = temporaryObject.objectDisplay {

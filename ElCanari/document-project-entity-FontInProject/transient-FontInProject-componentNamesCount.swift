@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_FontInProject_componentNamesCount (
        _ self_mComponentNames_count : Int
 ) -> Int {
+
 //--- START OF USER ZONE 2
        return self_mComponentNames_count
 //--- END OF USER ZONE 2

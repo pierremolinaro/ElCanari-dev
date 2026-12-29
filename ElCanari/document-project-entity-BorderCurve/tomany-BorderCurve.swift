@@ -832,3 +832,4 @@ class StoredArrayOf_BorderCurve : StandAloneArrayOf_BorderCurve, EBSignatureObse
 
 //--------------------------------------------------------------------------------------------------
 
+

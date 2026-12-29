@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceRoot_packagePadNameSetsAreConsistent (
        _ self_mPackages_padNameSet : [any PackageInDevice_padNameSet]
 ) -> Bool {
+
 //--- START OF USER ZONE 2
    var ok = true
    var idx = 1

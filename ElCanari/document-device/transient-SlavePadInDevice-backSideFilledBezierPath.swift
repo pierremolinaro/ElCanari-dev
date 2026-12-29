@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SlavePadInDevice_backSideFilledBezierPath (
@@ -24,6 +23,7 @@ import CanariGeometry
        _ self_mShape : PadShape,                                     
        _ self_mStyle : SlavePadStyle
 ) -> BezierPath {
+
 //--- START OF USER ZONE 2
     let xCenter = self_mCenterX
     let yCenter = self_mCenterY

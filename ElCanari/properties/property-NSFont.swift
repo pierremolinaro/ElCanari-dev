@@ -14,3 +14,4 @@ typealias EBStoredProperty_NSFont      = EBStoredProperty <NSFont>
 typealias EBStandAloneProperty_NSFont  = EBStandAloneProperty <NSFont>
 typealias EBPreferenceProperty_NSFont  = EBPreferenceProperty <NSFont>
 
+

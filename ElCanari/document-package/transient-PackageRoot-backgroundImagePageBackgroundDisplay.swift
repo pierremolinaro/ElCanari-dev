@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageRoot_backgroundImagePageBackgroundDisplay (
        _ self_packageObjects_objectDisplay : [any PackageObject_objectDisplay],
        _ self_mModelImageData : Data
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var result = EBShape ()
       //--- Add

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_strokeBezierPath (
        _ self_mSelectedPackage_mStrokeBezierPath : NSBezierPath?
 ) -> BezierPath {
+
 //--- START OF USER ZONE 2
         if let bp = self_mSelectedPackage_mStrokeBezierPath {
           return BezierPath (bp)

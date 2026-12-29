@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageDimension_objectDisplay (
@@ -29,6 +28,7 @@ import CanariGeometry
        _ prefs_packageBackgroundColor : NSColor,          
        _ prefs_packageDimensionColor : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
   let arrowSize = CanariLength.pt (0.5)
   let p1 = CanariPoint (x: self_x1, y: self_y1)

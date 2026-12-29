@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DevicePinInProject_pinQualifiedName (
        _ self_mSymbolInstanceName : String,                    
        _ self_mPinName : String
 ) -> PinQualifiedNameStruct {
+
 //--- START OF USER ZONE 2
 //         if self_mPinName.isEmpty {
 //           Swift.print ("\(#file):\(#line) self_mPinName")

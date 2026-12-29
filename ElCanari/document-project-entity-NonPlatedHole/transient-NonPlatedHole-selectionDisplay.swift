@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_NonPlatedHole_selectionDisplay (
@@ -24,6 +23,7 @@ import CanariGeometry
        _ prefs_hiliteWidthMultipliedByTen : Int,          
        _ self_mShowTextRotationKnobInBoard : Bool
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let af = CanariAffinity.translating (x: self_mX, y: self_mY).rotating (by: self_mRotation)
         var shape = EBShape ()

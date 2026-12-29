@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_componentIsPlacedInBoard (
        _ self_BoardObject_isPlacedInBoard : Bool
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return self_BoardObject_isPlacedInBoard
 //--- END OF USER ZONE 2

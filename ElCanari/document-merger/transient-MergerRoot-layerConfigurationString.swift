@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerRoot_layerConfigurationString (
        _ self_mArtwork_layerConfiguration : LayerConfiguration?
 ) -> String {
+
 //--- START OF USER ZONE 2
          if let layerConfiguration = self_mArtwork_layerConfiguration {
            switch layerConfiguration {

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutPackageDocument_segmentedControlSegmentIssueString (
        _ self_issues : CanariIssueArray
 ) -> String {
+
 //--- START OF USER ZONE 2
     var errorCount = 0
     var warningCount = 0

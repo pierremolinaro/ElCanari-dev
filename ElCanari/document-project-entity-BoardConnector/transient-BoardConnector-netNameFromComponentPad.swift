@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_netNameFromComponentPad (
        _ self_mComponent_padNetDictionary : PadNetDictionary?,    
        _ self_mComponentPadName : String
 ) -> String {
+
 //--- START OF USER ZONE 2
        if let netName = self_mComponent_padNetDictionary? [self_mComponentPadName] {
          return netName

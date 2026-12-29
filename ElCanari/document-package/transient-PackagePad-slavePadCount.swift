@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackagePad_slavePadCount (
        _ self_slaves_count : Int
 ) -> Int {
+
 //--- START OF USER ZONE 2
   return self_slaves_count
 //--- END OF USER ZONE 2

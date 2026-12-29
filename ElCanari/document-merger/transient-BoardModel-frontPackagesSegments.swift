@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_frontPackagesSegments (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_frontPackages_y2 : [any SegmentEntity_y2],    
        _ self_frontPackages_width : [any SegmentEntity_width]
 ) -> MergerSegmentArray {
+
 //--- START OF USER ZONE 2
   var segmentArray = [CanariSegment] ()
   var idx = 0

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_canRemoveSelectedFonts (
        _ self_projectFontController_selectedArray_all_canRemoveFont : [any FontInProject_canRemoveFont]
 ) -> Bool {
+
 //--- START OF USER ZONE 2
          for font in self_projectFontController_selectedArray_all_canRemoveFont {
            let canRemoveFont = font.canRemoveFont ?? false

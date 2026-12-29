@@ -93,3 +93,4 @@ typealias EBComputedProperty_QRCodeCorrectionLevel   = EBEnumGenericComputedProp
 typealias EBPreferenceProperty_QRCodeCorrectionLevel = EBEnumPreferenceProperty <QRCodeCorrectionLevel>
 
 //--------------------------------------------------------------------------------------------------
+

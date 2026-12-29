@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PointInSchematic_status (
        _ self_location : CanariPoint,              
        _ self_isConnected : Bool
 ) -> SchematicPointStatus {
+
 //--- START OF USER ZONE 2
          return SchematicPointStatus (location: self_location, connected: self_isConnected)
 //--- END OF USER ZONE 2

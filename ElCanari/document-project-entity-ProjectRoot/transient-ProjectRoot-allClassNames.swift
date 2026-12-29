@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_allClassNames (
        _ self_mNetClasses_mNetClassName : [any NetClassInProject_mNetClassName]
 ) -> StringArray {
+
 //--- START OF USER ZONE 2
         var array = [String] ()
         for netClass in self_mNetClasses_mNetClassName {

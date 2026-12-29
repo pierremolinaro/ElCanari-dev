@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutMergerDocument_statusWarningCount (
        _ self_issues : CanariIssueArray
 ) -> Int {
+
 //--- START OF USER ZONE 2
         return self_issues.warningCount
 //--- END OF USER ZONE 2

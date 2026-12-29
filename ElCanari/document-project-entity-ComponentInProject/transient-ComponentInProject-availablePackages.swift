@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_availablePackages (
        _ self_mDevice_packageNames : StringArray?
 ) -> StringArray {
+
 //--- START OF USER ZONE 2
         return self_mDevice_packageNames ?? []
 //--- END OF USER ZONE 2

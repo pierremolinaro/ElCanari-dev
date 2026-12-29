@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutSymbolDocument_addOvalButtonImage (
        _ prefs_symbolColor : NSColor
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
         let temporaryObject = SymbolOval (nil)
         if let displayShape = temporaryObject.objectDisplay {

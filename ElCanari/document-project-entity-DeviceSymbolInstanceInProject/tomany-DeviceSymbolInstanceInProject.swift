@@ -469,3 +469,4 @@ class StoredArrayOf_DeviceSymbolInstanceInProject : StandAloneArrayOf_DeviceSymb
 
 //--------------------------------------------------------------------------------------------------
 
+

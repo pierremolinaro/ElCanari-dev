@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageInDevice_backSidePadFilledBezierPathArray (
        _ self_mMasterPads_backSideFilledBezierPathArray : [any MasterPadInDevice_backSideFilledBezierPathArray]
 ) -> BezierPathArray {
+
 //--- START OF USER ZONE 2
    var result = BezierPathArray ()
    for filledBezierPath in self_mMasterPads_backSideFilledBezierPathArray {

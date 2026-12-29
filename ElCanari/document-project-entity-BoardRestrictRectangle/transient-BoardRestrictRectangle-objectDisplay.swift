@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardRestrictRectangle_objectDisplay (
@@ -38,6 +37,7 @@ import CanariGeometry
        _ prefs_inner4SideRestrictRectangleColorForBoard : NSColor,
        _ prefs_backSideRestrictRectangleColorForBoard : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let GRID_INTERVAL = CanariLength.pt (2.0)
         let GRID_LINE_WIDTH = CanariLength.pt (0.5)

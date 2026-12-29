@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardLine_objectDisplay (
@@ -25,6 +24,7 @@ import CanariGeometry
        _ prefs_frontSideLegendColorForBoard : NSColor,
        _ prefs_backSideLegendColorForBoard : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
       var bp = BezierPath ()
       bp.lineWidth = self_mWidth

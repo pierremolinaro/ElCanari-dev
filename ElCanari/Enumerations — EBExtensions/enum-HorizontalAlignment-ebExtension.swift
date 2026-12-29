@@ -93,3 +93,4 @@ typealias EBComputedProperty_HorizontalAlignment   = EBEnumGenericComputedProper
 typealias EBPreferenceProperty_HorizontalAlignment = EBEnumPreferenceProperty <HorizontalAlignment>
 
 //--------------------------------------------------------------------------------------------------
+

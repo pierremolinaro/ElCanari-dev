@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolPin_selectionDisplay (
@@ -23,6 +22,7 @@ import CanariGeometry
        _ self_xNumber : CanariLength,                 
        _ self_yNumber : CanariLength
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     var shape = EBShape ()
     let pinPoint = CanariPoint (x: self_xPin, y: self_yPin)

@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_boardLimitsBezierPaths (
        _ self_modelWidth : CanariLength,                     
        _ self_modelHeight : CanariLength
 ) -> BezierPathArray {
+
 //--- START OF USER ZONE 2
   let modelWidth = self_modelWidth
   let modelHeight = self_modelHeight

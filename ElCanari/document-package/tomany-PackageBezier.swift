@@ -859,3 +859,4 @@ final class TransientArrayOfSuperOf_PackageBezier <SUPER : EBManagedObject> : Re
 
 //--------------------------------------------------------------------------------------------------
 
+

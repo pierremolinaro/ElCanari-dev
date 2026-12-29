@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_sheetIndexes (
        _ self_mSheets : [AnyObject]
 ) -> IntArray {
+
 //--- START OF USER ZONE 2
         var result = [Int] ()
         for sheet in self_mSheets {

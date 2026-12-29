@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_viaDefaultHoleDiameter (
        _ self_mTracksP1_netClassViaHoleDiameter : [any BoardTrack_netClassViaHoleDiameter],
        _ self_mTracksP2_netClassViaHoleDiameter : [any BoardTrack_netClassViaHoleDiameter]
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
         var holes = Set <CanariLength> ()
         for track in self_mTracksP1_netClassViaHoleDiameter {

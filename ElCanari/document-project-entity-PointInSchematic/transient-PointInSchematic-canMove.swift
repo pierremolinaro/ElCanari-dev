@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PointInSchematic_canMove (
        _ self_mSymbol_none : Bool
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return self_mSymbol_none
 //--- END OF USER ZONE 2

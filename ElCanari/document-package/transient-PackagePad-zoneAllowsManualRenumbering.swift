@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackagePad_zoneAllowsManualRenumbering (
        _ self_zone_zoneNumbering : PadNumbering?
 ) -> Bool {
+
 //--- START OF USER ZONE 2
    if let zoneNumbering = self_zone_zoneNumbering {
      return zoneNumbering == .noNumbering

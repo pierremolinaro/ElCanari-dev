@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_objectDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_actualPadDiameter : CanariLength,         
        _ prefs_frontSidePadColorForBoard : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var shape = EBShape ()
         if self_isVia { // !self_connectedToComponent && (self_side == .both) {

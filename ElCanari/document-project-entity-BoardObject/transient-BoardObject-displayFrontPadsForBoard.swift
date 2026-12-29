@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardObject_displayFrontPadsForBoard (
        _ self_mRoot_displayFrontPadsForBoard : Bool?
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return self_mRoot_displayFrontPadsForBoard ?? true
 //--- END OF USER ZONE 2

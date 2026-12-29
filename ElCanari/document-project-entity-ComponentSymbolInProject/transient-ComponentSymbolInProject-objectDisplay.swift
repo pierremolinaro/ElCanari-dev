@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentSymbolInProject_objectDisplay (
@@ -31,6 +30,7 @@ import CanariGeometry
        _ self_mSymbolInstanceName : String,                       
        _ self_mSymbolTypeName : String
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var shape = EBShape ()
         let strokeShape = EBShape (stroke: [BezierPath (self_symbolInfo.strokeBezierPath)], prefs_symbolColorForSchematic)

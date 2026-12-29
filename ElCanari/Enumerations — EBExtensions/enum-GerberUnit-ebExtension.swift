@@ -93,3 +93,4 @@ typealias EBComputedProperty_GerberUnit   = EBEnumGenericComputedProperty <Gerbe
 typealias EBPreferenceProperty_GerberUnit = EBEnumPreferenceProperty <GerberUnit>
 
 //--------------------------------------------------------------------------------------------------
+

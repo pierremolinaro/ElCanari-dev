@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_issues (
@@ -26,6 +25,7 @@ import CanariGeometry
        _ self_mComponent_mSlavePadsShouldBeRouted : Bool?,
        _ self_mComponent_padNetDictionary : PadNetDictionary?
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
       //--- self_mPadIndex: // 0 -> master pad, > 0 : slave pad
         let shouldBeConnected = (self_mPadIndex == 0) || (self_mComponent_mSlavePadsShouldBeRouted ?? false)

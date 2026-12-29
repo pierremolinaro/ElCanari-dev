@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardTrack_trackSide (
        _ self_mSide : TrackSide
 ) -> TrackSide {
+
 //--- START OF USER ZONE 2
          return self_mSide
 //--- END OF USER ZONE 2

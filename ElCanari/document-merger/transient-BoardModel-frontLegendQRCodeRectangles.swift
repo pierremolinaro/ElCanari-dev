@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_frontLegendQRCodeRectangles (
@@ -25,6 +24,7 @@ import CanariGeometry
        _ self_legendFrontQRCodes_p3x : [any RectangleEntity_p3x], 
        _ self_legendFrontQRCodes_p3y : [any RectangleEntity_p3y]
 ) -> MergerRectangleArray {
+
 //--- START OF USER ZONE 2
         var result = MergerRectangleArray ()
         var idx = 0

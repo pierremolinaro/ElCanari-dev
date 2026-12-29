@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageOval_selectionDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_height : CanariLength,                    
        _ self_PackageObject_knobSize : Double
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
   var shape = EBShape ()
   let x = self_x

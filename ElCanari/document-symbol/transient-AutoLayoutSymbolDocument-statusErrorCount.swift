@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutSymbolDocument_statusErrorCount (
        _ self_symbolIssues : CanariIssueArray
 ) -> Int {
+
 //--- START OF USER ZONE 2
          return self_symbolIssues.errorCount
 //--- END OF USER ZONE 2

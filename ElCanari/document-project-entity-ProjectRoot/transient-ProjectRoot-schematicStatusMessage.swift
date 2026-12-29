@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_schematicStatusMessage (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_mSheets_schematicConnexionWarnings : [any SheetInProject_schematicConnexionWarnings],
        _ self_mSheets_schematicConnexionErrors : [any SheetInProject_schematicConnexionErrors]
 ) -> String {
+
 //--- START OF USER ZONE 2
         var array = [String] ()
         var errorCount = 0

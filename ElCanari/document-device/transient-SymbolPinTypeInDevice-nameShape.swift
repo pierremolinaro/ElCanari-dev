@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolPinTypeInDevice_nameShape (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_mPinNameIsDisplayedInSchematics : Bool,      
        _ prefs_pinNameFont : NSFont
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     var shape = EBShape ()
     let nameTextAttributes : [NSAttributedString.Key : Any] = [

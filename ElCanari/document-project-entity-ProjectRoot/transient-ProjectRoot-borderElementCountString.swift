@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_borderElementCountString (
        _ self_mBorderCurves_count : Int
 ) -> String {
+
 //--- START OF USER ZONE 2
         if self_mBorderCurves_count == 0 {
           return "No element"

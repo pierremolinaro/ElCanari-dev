@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PointInSchematic_location (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mSymbol_symbolInfo : ComponentSymbolInfo?,
        _ self_mSymbol_mSymbolInstanceName : String?
 ) -> CanariPoint {
+
 //--- START OF USER ZONE 2
         if let symbolPins = self_mSymbol_symbolInfo?.pins, let symbolInstanceName = self_mSymbol_mSymbolInstanceName {
           for pin in symbolPins {

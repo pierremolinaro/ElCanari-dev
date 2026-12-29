@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DevicePadAssignmentInProject_pinPadAssignment (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mPin_mSymbolInstanceName : String?,                        
        _ self_mPin_mPinName : String?
 ) -> ThreeStrings {
+
 //--- START OF USER ZONE 2
        return ThreeStrings (left: self_mPadName, center: self_mPin_mSymbolInstanceName ?? "", right: self_mPin_mPinName ?? "")
 //--- END OF USER ZONE 2

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardRestrictRectangle_exposeTrackCopperAvailable (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mIsInInner4Layer : Bool,                                       
        _ self_mAllowTracksInside : Bool
 ) -> Bool {
+
 //--- START OF USER ZONE 2
    return self_mAllowTracksInside && !(self_mIsInInner1Layer || self_mIsInInner2Layer || self_mIsInInner3Layer || self_mIsInInner4Layer)
 //--- END OF USER ZONE 2

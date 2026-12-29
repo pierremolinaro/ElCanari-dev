@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_canChangePackage (
        _ self_componentController_selectedArray_all_availablePackages : [any ComponentInProject_availablePackages]
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         var result = false
          if self_componentController_selectedArray_all_availablePackages.count > 0 {

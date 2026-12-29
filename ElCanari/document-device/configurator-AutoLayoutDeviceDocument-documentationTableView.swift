@@ -12,7 +12,6 @@ import CanariGeometry
 import UniformTypeIdentifiers
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 extension AutoLayoutDeviceDocument {

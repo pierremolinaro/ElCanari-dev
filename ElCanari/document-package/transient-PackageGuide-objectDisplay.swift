@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageGuide_objectDisplay (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_x2 : CanariLength,                      
        _ self_y2 : CanariLength
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
   var bp = BezierPath ()
   bp.move (to: CanariPoint (x: self_x1, y: self_y1))

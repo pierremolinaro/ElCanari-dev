@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerBoardInstance_selectionDisplay (
        _ prefs_selectionHiliteColor : NSColor,                  
        _ self_instanceRect : CanariRect
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
       let frameWidth = CanariLength.pt (0.5)
       let r : CanariRect = self_instanceRect

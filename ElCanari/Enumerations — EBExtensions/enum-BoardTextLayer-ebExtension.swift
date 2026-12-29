@@ -93,3 +93,4 @@ typealias EBComputedProperty_BoardTextLayer   = EBEnumGenericComputedProperty <B
 typealias EBPreferenceProperty_BoardTextLayer = EBEnumPreferenceProperty <BoardTextLayer>
 
 //--------------------------------------------------------------------------------------------------
+

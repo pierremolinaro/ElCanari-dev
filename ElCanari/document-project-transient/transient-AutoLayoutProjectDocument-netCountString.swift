@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_netCountString (
        _ root_netsDescription : NetInfoArray
 ) -> String {
+
 //--- START OF USER ZONE 2
         if root_netsDescription.count == 0 {
           return "No net"

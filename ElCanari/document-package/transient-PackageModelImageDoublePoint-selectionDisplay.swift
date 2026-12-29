@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageModelImageDoublePoint_selectionDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_mSecondDy : CanariLength,                                  
        _ self_mRoot_mModelPointsCircleRadius : Int?
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
   var shape = EBShape ()
   let firstPointRadiusInCocoaUnit = CanariLength.pt (self_mRoot_mModelPointsCircleRadius ?? 10)

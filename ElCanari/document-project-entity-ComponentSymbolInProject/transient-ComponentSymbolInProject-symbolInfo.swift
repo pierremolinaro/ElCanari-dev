@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentSymbolInProject_symbolInfo (
@@ -31,6 +30,7 @@ import CanariGeometry
        _ self_mCenterY : CanariLength,                         
        _ self_mPoints_symbolNameNetName : [any PointInSchematic_symbolNameNetName]
 ) -> ComponentSymbolInfo {
+
 //--- START OF USER ZONE 2
       //--- Symbol pin name - net dictionary
         var pinNetNameDictionary = [String : String] ()

@@ -194,7 +194,7 @@ extension AutoLayoutProjectDocumentSubClass {
                                                         success _ : Bool,
                                                         contextInfo _ : Any?) {
      //    self.mPrintOperation = nil // Crash !
-    DispatchQueue.main.async { self.mPrintOperation = nil }
+    Task { @MainActor in self.mPrintOperation = nil }
   }
 
   // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -

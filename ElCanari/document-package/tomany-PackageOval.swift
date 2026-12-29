@@ -579,3 +579,4 @@ final class TransientArrayOfSuperOf_PackageOval <SUPER : EBManagedObject> : Read
 
 //--------------------------------------------------------------------------------------------------
 
+

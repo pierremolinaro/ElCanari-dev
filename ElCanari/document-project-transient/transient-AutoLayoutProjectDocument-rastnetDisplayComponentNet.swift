@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_rastnetDisplayComponentNet (
        _ root_mRastnetDisplay : RastnetDisplay
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return root_mRastnetDisplay == .componentNets
 //--- END OF USER ZONE 2

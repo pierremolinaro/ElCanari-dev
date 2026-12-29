@@ -109,3 +109,4 @@ fileprivate let kEntityDictionary : [String : EBManagedObject.Type] = [
 }
 
 //--------------------------------------------------------------------------------------------------
+

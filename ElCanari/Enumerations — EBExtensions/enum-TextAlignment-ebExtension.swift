@@ -85,3 +85,4 @@ typealias EBComputedProperty_TextAlignment   = EBEnumGenericComputedProperty <Te
 typealias EBPreferenceProperty_TextAlignment = EBEnumPreferenceProperty <TextAlignment>
 
 //--------------------------------------------------------------------------------------------------
+

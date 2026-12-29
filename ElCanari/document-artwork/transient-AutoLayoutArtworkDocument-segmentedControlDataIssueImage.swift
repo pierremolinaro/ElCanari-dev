@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutArtworkDocument_segmentedControlDataIssueImage (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ root_hasDataWarning : Bool,                                                
        _ root_emptyDrillFileExtension : Bool
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
   var hasError = root_emptyDrillFileExtension
   var idx = 0

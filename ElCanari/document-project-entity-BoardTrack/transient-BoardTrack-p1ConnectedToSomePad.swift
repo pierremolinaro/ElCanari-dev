@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardTrack_p1ConnectedToSomePad (
        _ self_mConnectorP1_isConnectedToSomePad : Bool?
 ) -> Bool {
+
 //--- START OF USER ZONE 2
        return self_mConnectorP1_isConnectedToSomePad ?? false
 //--- END OF USER ZONE 2

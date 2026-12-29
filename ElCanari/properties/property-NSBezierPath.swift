@@ -14,3 +14,4 @@ typealias EBStoredProperty_NSBezierPath      = EBStoredProperty <NSBezierPath>
 typealias EBStandAloneProperty_NSBezierPath  = EBStandAloneProperty <NSBezierPath>
 typealias EBPreferenceProperty_NSBezierPath  = EBPreferenceProperty <NSBezierPath>
 
+

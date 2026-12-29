@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_modelDataLengthString (
        _ self_modelData : Data
 ) -> String {
+
 //--- START OF USER ZONE 2
     "\(self_modelData.count) bytes"
 //--- END OF USER ZONE 2

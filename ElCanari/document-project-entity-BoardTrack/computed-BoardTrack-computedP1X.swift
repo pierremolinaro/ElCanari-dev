@@ -12,12 +12,12 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func computed_BoardTrack_computedP1X (
        _ self_mConnectorP1_location : CanariPoint?
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
         return self_mConnectorP1_location?.x ?? .zero
 //--- END OF USER ZONE 2

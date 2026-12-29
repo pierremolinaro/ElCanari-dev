@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutArtworkDocument_statusMessage (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ root_emptyDrillFileExtension : Bool,                      
        _ self_documentFileName : String
 ) -> String {
+
 //--- START OF USER ZONE 2
         let n = root_fileGenerationParameterArray_fileExtension.count
         var result = ""

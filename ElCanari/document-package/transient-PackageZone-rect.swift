@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageZone_rect (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_width : CanariLength,         
        _ self_height : CanariLength
 ) -> CanariRect {
+
 //--- START OF USER ZONE 2
     return CanariRect (left: self_x, bottom: self_y, width: self_width, height: self_height)
 //--- END OF USER ZONE 2

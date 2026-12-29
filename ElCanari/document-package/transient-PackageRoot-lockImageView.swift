@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageRoot_lockImageView (
        _ self_mPointsAreLocked : Bool
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
        let imageName = self_mPointsAreLocked ? NSImage.lockLockedTemplateName : NSImage.lockUnlockedTemplateName
        return NSImage (named: imageName)!

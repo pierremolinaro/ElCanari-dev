@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_viaShapes (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_vias_y : [any BoardModelVia_y],   
        _ self_vias_padDiameter : [any BoardModelVia_padDiameter]
 ) -> MergerViaShapeArray {
+
 //--- START OF USER ZONE 2
   var array = [MergerViaShape] ()
   var idx = 0

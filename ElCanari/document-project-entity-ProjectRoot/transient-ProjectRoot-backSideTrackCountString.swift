@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_backSideTrackCountString (
        _ self_mBoardObjects_trackSide : [any BoardObject_trackSide]
 ) -> String {
+
 //--- START OF USER ZONE 2
         var n = 0
         for track in self_mBoardObjects_trackSide {

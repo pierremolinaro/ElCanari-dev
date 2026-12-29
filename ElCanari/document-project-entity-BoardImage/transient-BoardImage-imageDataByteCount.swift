@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardImage_imageDataByteCount (
        _ self_mImageData : Data
 ) -> String {
+
 //--- START OF USER ZONE 2
         return "\(self_mImageData.count) bytes"
 //--- END OF USER ZONE 2

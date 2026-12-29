@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerRoot_boardOutlineRectDisplay (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ prefs_mergerBoardViewDisplayBoardLimits : Bool,      
        _ prefs_mergerColorBoardLimits : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     var shape = EBShape ()
     if prefs_mergerBoardViewDisplayBoardLimits && !self_boardRect.isEmpty {

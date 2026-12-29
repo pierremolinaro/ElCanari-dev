@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardQRCode_signatureForERCChecking (
@@ -23,6 +22,7 @@ import CanariGeometry
        _ self_mRotation : CanariAngle,                         
        _ self_mDrawFrame : Bool
 ) -> UInt32 {
+
 //--- START OF USER ZONE 2
         var crc : UInt32 = 0
         crc.accumulate (u32: self_mCenterX.ebHashValue ())

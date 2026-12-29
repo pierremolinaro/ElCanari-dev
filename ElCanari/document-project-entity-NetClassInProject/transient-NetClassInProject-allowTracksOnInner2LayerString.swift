@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_NetClassInProject_allowTracksOnInner2LayerString (
        _ self_mAllowTracksOnInner2Layer : Bool
 ) -> String {
+
 //--- START OF USER ZONE 2
         return self_mAllowTracksOnInner2Layer ? "yes" : "no"
 //--- END OF USER ZONE 2

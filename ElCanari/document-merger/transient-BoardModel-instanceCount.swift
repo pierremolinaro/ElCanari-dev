@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_instanceCount (
        _ self_myInstances_count : Int
 ) -> Int {
+
 //--- START OF USER ZONE 2
   return self_myInstances_count ;
 //--- END OF USER ZONE 2

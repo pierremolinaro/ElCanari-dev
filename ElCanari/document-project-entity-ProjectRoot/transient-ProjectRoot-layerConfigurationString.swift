@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_layerConfigurationString (
        _ self_mLayerConfiguration : LayerConfiguration
 ) -> String {
+
 //--- START OF USER ZONE 2
          switch self_mLayerConfiguration {
          case .twoLayers :

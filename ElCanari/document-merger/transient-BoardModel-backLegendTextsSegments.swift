@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_backLegendTextsSegments (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_backLegendTexts_y2 : [any SegmentEntity_y2],    
        _ self_backLegendTexts_width : [any SegmentEntity_width]
 ) -> MergerSegmentArray {
+
 //--- START OF USER ZONE 2
   var segmentArray = [CanariSegment] ()
   var idx = 0

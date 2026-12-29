@@ -85,3 +85,4 @@ typealias EBComputedProperty_RestrictRectangleLayer   = EBEnumGenericComputedPro
 typealias EBPreferenceProperty_RestrictRectangleLayer = EBEnumPreferenceProperty <RestrictRectangleLayer>
 
 //--------------------------------------------------------------------------------------------------
+

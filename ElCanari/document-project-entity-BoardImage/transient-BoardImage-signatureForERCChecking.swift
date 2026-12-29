@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardImage_signatureForERCChecking (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mImageData : Data,                              
        _ self_mRotation : CanariAngle
 ) -> UInt32 {
+
 //--- START OF USER ZONE 2
         var crc : UInt32 = 0
         crc.accumulate (u32: self_mCenterX.ebHashValue ())

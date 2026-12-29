@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutMergerDocument_modelVersionErrorMessage (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ root_boardModels_modelVersion : [any BoardModel_modelVersion],      
        _ root_boardModels_ignoreModelVersionError : [any BoardModel_ignoreModelVersionError]
 ) -> String {
+
 //--- START OF USER ZONE 2
       var s = ""
     //-------------------- Check for model version

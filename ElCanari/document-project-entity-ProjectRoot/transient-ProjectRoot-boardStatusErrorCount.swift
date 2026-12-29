@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_boardStatusErrorCount (
        _ self_boardIssues : CanariIssueArray
 ) -> Int {
+
 //--- START OF USER ZONE 2
         var errorCount = 0
         for issue in self_boardIssues {

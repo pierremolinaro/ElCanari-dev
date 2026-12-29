@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutPackageDocument_noIssue (
        _ self_issues : CanariIssueArray
 ) -> Bool {
+
 //--- START OF USER ZONE 2
    return self_issues.count == 0
 //--- END OF USER ZONE 2

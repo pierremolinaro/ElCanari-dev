@@ -12,13 +12,13 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardTrack_trackLengthInCanariUnit (
        _ self_mConnectorP1_location : CanariPoint?,           
        _ self_mConnectorP2_location : CanariPoint?
 ) -> Double {
+
 //--- START OF USER ZONE 2
        if let p1 = self_mConnectorP1_location, let p2 = self_mConnectorP2_location {
          return Double (p1.distance (to: p2).cuValue)

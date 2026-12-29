@@ -93,3 +93,4 @@ typealias EBComputedProperty_BoardLineLayer   = EBEnumGenericComputedProperty <B
 typealias EBPreferenceProperty_BoardLineLayer = EBEnumPreferenceProperty <BoardLineLayer>
 
 //--------------------------------------------------------------------------------------------------
+

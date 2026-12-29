@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolPin_issues (
@@ -23,6 +22,7 @@ import CanariGeometry
        _ self_yNumber : CanariLength,       
        _ self_name : String
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
   var issues = [CanariIssue] ()
   if self_name.isEmpty {

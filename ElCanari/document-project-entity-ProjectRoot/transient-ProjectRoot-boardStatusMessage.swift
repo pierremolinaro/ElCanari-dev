@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_boardStatusMessage (
        _ self_boardIssues : CanariIssueArray,             
        _ self_unplacedPackages : StringTagArray
 ) -> String {
+
 //--- START OF USER ZONE 2
         var statusMessage = [String] ()
         var errorCount = 0

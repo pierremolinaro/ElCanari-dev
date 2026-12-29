@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageArc_issues (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_arcAngle : CanariAngle,        
        _ self_pathIsClosed : Bool
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
   return CanariIssueArray ()
 //--- END OF USER ZONE 2

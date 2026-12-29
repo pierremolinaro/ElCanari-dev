@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolTypeInDevice_pinNameShape (
        _ self_mPinTypes_nameShape : [any SymbolPinTypeInDevice_nameShape]
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var shape = EBShape ()
         for p in self_mPinTypes_nameShape {

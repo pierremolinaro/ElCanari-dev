@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_WireInSchematic_netClassName (
        _ self_mP1_netClassName : String?
 ) -> String {
+
 //--- START OF USER ZONE 2
         return self_mP1_netClassName ?? ""
 //--- END OF USER ZONE 2

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardText_signatureForERCChecking (
@@ -27,6 +26,7 @@ import CanariGeometry
        _ self_mWeight : Double,                              
        _ self_mOblique : Bool
 ) -> UInt32 {
+
 //--- START OF USER ZONE 2
         var crc : UInt32 = 0
         if (self_mLayer == .layoutBack) || (self_mLayer == .layoutFront) {

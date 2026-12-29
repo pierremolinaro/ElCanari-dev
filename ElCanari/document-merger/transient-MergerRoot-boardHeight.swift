@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerRoot_boardHeight (
        _ self_boardRect : CanariRect
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
   return self_boardRect.height
 //--- END OF USER ZONE 2

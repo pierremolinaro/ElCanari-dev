@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BorderCurve_objectDisplay (
@@ -28,6 +27,7 @@ import CanariGeometry
        _ self_mRoot_mBoardClearance : CanariLength?, 
        _ self_mRoot_mBoardShape : BoardShape?
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var result = EBShape ()
         if let boardShape = self_mRoot_mBoardShape,

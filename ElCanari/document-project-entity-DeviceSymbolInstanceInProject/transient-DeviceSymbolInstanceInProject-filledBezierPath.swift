@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceSymbolInstanceInProject_filledBezierPath (
        _ self_mSymbolType_mFilledBezierPath : NSBezierPath?
 ) -> NSBezierPath {
+
 //--- START OF USER ZONE 2
         return self_mSymbolType_mFilledBezierPath ?? NSBezierPath ()
 //--- END OF USER ZONE 2

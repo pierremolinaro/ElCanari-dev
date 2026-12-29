@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_ercStatusMessage (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mLastERCCheckingSignature : UInt32,       
        _ self_signatureForERCChecking : UInt32
 ) -> String {
+
 //--- START OF USER ZONE 2
         if self_mLastERCCheckingSignature != self_signatureForERCChecking {
           return "ERC checking not done"

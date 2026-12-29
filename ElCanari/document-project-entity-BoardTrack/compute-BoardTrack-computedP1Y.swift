@@ -19,6 +19,7 @@ extension BoardTrack {
   // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
   func compute_computedP1Y_property (_ inValue : CanariLength) {
+
 //--- START OF USER ZONE 2
         self.mConnectorP1?.mY = inValue
 //--- END OF USER ZONE 2

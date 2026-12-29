@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_fileSystemDeviceLibraryStatusImage (
        _ self_mDevices_mFileSystemStatusRequiresAttentionForDeviceInProject : [any DeviceInProject_mFileSystemStatusRequiresAttentionForDeviceInProject]
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
          var result = false
          var idx = 0

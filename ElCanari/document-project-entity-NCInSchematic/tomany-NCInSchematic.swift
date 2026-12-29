@@ -264,3 +264,4 @@ final class TransientArrayOfSuperOf_NCInSchematic <SUPER : EBManagedObject> : Re
 
 //--------------------------------------------------------------------------------------------------
 
+

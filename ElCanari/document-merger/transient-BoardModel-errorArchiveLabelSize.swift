@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_errorArchiveLabelSize (
        _ self_ignoreModelVersionError : Bool
 ) -> EBControlSize {
+
 //--- START OF USER ZONE 2
         return self_ignoreModelVersionError ? .mini : .small
 //--- END OF USER ZONE 2

@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DevicePinInProject_descriptor (
@@ -29,6 +28,7 @@ import CanariGeometry
        _ self_mYNumber : CanariLength,                   
        _ self_mNumberHorizontalAlignment : HorizontalAlignment
 ) -> PinInProjectDescriptor {
+
 //--- START OF USER ZONE 2
         return PinInProjectDescriptor (
           pinName: self_mPinName,

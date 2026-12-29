@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentSymbolInProject_selectionDisplay (
@@ -27,6 +26,7 @@ import CanariGeometry
        _ self_symbolInfo : ComponentSymbolInfo,                      
        _ self_mRotation : QuadrantRotation
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var shape = EBShape ()
       //--- Frame symbol

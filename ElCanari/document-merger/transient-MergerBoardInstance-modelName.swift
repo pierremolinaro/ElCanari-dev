@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerBoardInstance_modelName (
        _ self_myModel_name : String?
 ) -> String {
+
 //--- START OF USER ZONE 2
   return self_myModel_name ?? ""
 //--- END OF USER ZONE 2

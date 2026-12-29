@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceRoot_imageIsValid (
        _ self_mImageData : Data
 ) -> Bool {
+
 //--- START OF USER ZONE 2
   return NSImage (data: self_mImageData) != nil
 //--- END OF USER ZONE 2

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolText_objectDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ prefs_symbolColor : NSColor,               
        _ prefs_pinNameFont : NSFont
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     let textAttributes : [NSAttributedString.Key : Any] = [
       NSAttributedString.Key.font : prefs_pinNameFont,

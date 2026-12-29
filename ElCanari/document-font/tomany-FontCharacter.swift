@@ -681,3 +681,4 @@ class StoredArrayOf_FontCharacter : StandAloneArrayOf_FontCharacter, EBSignature
 
 //--------------------------------------------------------------------------------------------------
 
+

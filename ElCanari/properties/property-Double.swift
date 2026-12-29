@@ -16,3 +16,4 @@ typealias EBStandAloneProperty_Double = EBStandAloneProperty <Double>
 typealias EBPreferenceProperty_Double = EBPreferenceProperty <Double>
 
 //--------------------------------------------------------------------------------------------------
+

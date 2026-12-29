@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_trackLengthString (
        _ self_mBoardObjects_trackLengthInCanariUnit : [any BoardObject_trackLengthInCanariUnit],
        _ self_mTrackLengthUnit : CanariLengthUnit
 ) -> String {
+
 //--- START OF USER ZONE 2
         var trackLengthInCanariUnit = 0.0
         for object in self_mBoardObjects_trackLengthInCanariUnit {

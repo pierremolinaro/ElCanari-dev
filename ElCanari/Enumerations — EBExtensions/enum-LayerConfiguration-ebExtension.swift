@@ -93,3 +93,4 @@ typealias EBComputedProperty_LayerConfiguration   = EBEnumGenericComputedPropert
 typealias EBPreferenceProperty_LayerConfiguration = EBEnumPreferenceProperty <LayerConfiguration>
 
 //--------------------------------------------------------------------------------------------------
+

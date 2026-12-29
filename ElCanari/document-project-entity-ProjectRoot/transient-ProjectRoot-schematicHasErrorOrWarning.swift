@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_schematicHasErrorOrWarning (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_mSheets_schematicConnexionWarnings : [any SheetInProject_schematicConnexionWarnings],
        _ self_mSheets_schematicConnexionErrors : [any SheetInProject_schematicConnexionErrors]
 ) -> Bool {
+
 //--- START OF USER ZONE 2
        if (self_unplacedSymbols.count > 0) || (self_netWarningCount > 0) {
          return true

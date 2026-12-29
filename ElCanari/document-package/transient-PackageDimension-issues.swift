@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageDimension_issues (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_x2 : CanariLength,                   
        _ self_y2 : CanariLength
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
    return CanariIssueArray ()
 //--- END OF USER ZONE 2

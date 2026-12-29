@@ -85,3 +85,4 @@ typealias EBComputedProperty_ConnectorSide   = EBEnumGenericComputedProperty <Co
 typealias EBPreferenceProperty_ConnectorSide = EBEnumPreferenceProperty <ConnectorSide>
 
 //--------------------------------------------------------------------------------------------------
+

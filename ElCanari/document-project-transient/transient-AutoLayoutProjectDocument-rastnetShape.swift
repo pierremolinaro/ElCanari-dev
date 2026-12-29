@@ -61,7 +61,6 @@ import CanariGeometry
 }
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_rastnetShape (
@@ -72,6 +71,7 @@ import CanariGeometry
        _ prefs_rastnetColorForBoard : NSColor,                    
        _ self_boardObjectsController_selectedArray_all_componentName : [any BoardObject_componentName]
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
       switch root_mRastnetDisplay {
       case .hidden :

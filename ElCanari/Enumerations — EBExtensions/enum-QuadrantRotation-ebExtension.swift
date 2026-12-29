@@ -101,3 +101,4 @@ typealias EBComputedProperty_QuadrantRotation   = EBEnumGenericComputedProperty 
 typealias EBPreferenceProperty_QuadrantRotation = EBEnumPreferenceProperty <QuadrantRotation>
 
 //--------------------------------------------------------------------------------------------------
+

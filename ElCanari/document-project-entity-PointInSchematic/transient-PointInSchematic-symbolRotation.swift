@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PointInSchematic_symbolRotation (
        _ self_mSymbol_mRotation : QuadrantRotation?,       
        _ self_mSymbol_mMirror : Bool?
 ) -> QuadrantRotation {
+
 //--- START OF USER ZONE 2
         var r = self_mSymbol_mRotation ?? .rotation0
         if self_mSymbol_mMirror ?? false {

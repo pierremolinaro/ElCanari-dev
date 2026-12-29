@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutMergerDocument_emptyDrillFileExtension (
        _ root_drillDataFileExtension : String
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return root_drillDataFileExtension.isEmpty
 //--- END OF USER ZONE 2

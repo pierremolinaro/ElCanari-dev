@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_boardIssues (
        _ self_mBoardObjects_issues : [any BoardObject_issues]
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
         var issues = CanariIssueArray ()
         for object in self_mBoardObjects_issues {

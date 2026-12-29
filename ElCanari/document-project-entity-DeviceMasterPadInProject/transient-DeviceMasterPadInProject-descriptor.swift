@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceMasterPadInProject_descriptor (
@@ -26,6 +25,7 @@ import CanariGeometry
        _ self_mStyle : PadStyle,                               
        _ self_mSlavePads_descriptor : [any DeviceSlavePadInProject_descriptor]
 ) -> MasterPadDescriptor {
+
 //--- START OF USER ZONE 2
         var slavePads = [SlavePadDescriptor] ()
         for sp in self_mSlavePads_descriptor {

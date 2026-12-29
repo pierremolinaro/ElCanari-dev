@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageSlavePad_padNumberDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ prefs_padNumberColor : NSColor,                    
        _ self_padNameForDisplay : String
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
       let textAttributes : [NSAttributedString.Key : Any] = [
         NSAttributedString.Key.font : prefs_padNumberFont,

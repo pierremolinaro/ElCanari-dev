@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutSymbolDocument_metadataStatus (
        _ self_symbolIssues : CanariIssueArray
 ) -> MetadataStatus {
+
 //--- START OF USER ZONE 2
   if self_symbolIssues.count == 0 {
     return .ok

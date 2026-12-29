@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceRoot_assignedPadProxies (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_mPadProxies_mPinInstanceName : [any PadProxyInDevice_mPinInstanceName],
        _ self_mPadProxies_isConnected : [any PadProxyInDevice_isConnected]
 ) -> AssignedPadProxiesInDevice {
+
 //--- START OF USER ZONE 2
         var array = [AssignedPadProxy] ()
         var idx = 0

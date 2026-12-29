@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_sheetGeometry (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mSchematicCustomWidth : CanariLength,  
        _ self_mSchematicCustomHeight : CanariLength
 ) -> SchematicSheetGeometry {
+
 //--- START OF USER ZONE 2
   let A4MinSize = PAPER_A4_MIN_SIZE
   let A4MaxSize = PAPER_A4_MAX_SIZE

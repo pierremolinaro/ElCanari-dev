@@ -93,3 +93,4 @@ typealias EBComputedProperty_VerticalAlignment   = EBEnumGenericComputedProperty
 typealias EBPreferenceProperty_VerticalAlignment = EBEnumPreferenceProperty <VerticalAlignment>
 
 //--------------------------------------------------------------------------------------------------
+

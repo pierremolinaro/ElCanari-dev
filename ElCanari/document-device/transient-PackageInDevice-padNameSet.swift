@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageInDevice_padNameSet (
        _ self_mMasterPads_mName : [any MasterPadInDevice_mName]
 ) -> StringSet {
+
 //--- START OF USER ZONE 2
    var result = StringSet ()
    for p in self_mMasterPads_mName {

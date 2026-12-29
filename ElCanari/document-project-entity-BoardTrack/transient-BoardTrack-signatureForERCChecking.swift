@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardTrack_signatureForERCChecking (
        _ self_mSide : TrackSide,                              
        _ self_actualTrackWidth : CanariLength
 ) -> UInt32 {
+
 //--- START OF USER ZONE 2
         var crc : UInt32 = 0
         crc.accumulate (u32: self_mSide.ebHashValue ())

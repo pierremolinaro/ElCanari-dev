@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolSolidOval_objectDisplay (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_height : CanariLength,                     
        _ prefs_symbolColor : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
   let r = CanariRect (
     left: self_x,

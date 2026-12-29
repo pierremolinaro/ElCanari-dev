@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_Preferences_fileSystemLibraryStatusImage (
        _ self_fileSystemLibraryIsOk : Bool
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
    return self_fileSystemLibraryIsOk ? NSImage.statusSuccess : NSImage.statusError
 //--- END OF USER ZONE 2

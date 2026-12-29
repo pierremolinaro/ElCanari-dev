@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_componentPadDictionary (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mSide : ComponentSide,                                 
        _ self_packagePadDictionary : PackageMasterPadDictionary
 ) -> ComponentPadDescriptorDictionary {
+
 //--- START OF USER ZONE 2
         var af = CanariAffinity.translating (x: self_mX, y: self_mY).rotating (by: self_mRotation)
         if self_mSide == .back {

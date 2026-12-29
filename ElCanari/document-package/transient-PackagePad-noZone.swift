@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackagePad_noZone (
        _ self_zone_none : Bool
 ) -> Bool {
+
 //--- START OF USER ZONE 2
    return self_zone_none
 //--- END OF USER ZONE 2

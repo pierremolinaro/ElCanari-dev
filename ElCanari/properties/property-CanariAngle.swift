@@ -16,3 +16,4 @@ typealias EBStandAloneProperty_CanariAngle = EBStandAloneProperty <CanariAngle>
 typealias EBPreferenceProperty_CanariAngle = EBPreferenceProperty <CanariAngle>
 
 //--------------------------------------------------------------------------------------------------
+

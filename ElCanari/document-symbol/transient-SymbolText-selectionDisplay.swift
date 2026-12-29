@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolText_selectionDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_horizontalAlignment : HorizontalAlignment,
        _ prefs_pinNameFont : NSFont
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     var shape = EBShape ()
     let origin = CanariPoint (x: self_x, y: self_y)

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SheetInProject_schematicConnexionWarnings (
        _ self_issues : CanariIssueArray
 ) -> Int {
+
 //--- START OF USER ZONE 2
         var n = 0
         for issue in self_issues {

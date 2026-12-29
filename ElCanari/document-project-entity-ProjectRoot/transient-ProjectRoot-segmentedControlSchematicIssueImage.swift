@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_segmentedControlSchematicIssueImage (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mSheets_schematicConnexionWarnings : [any SheetInProject_schematicConnexionWarnings],
        _ self_mSheets_schematicConnexionErrors : [any SheetInProject_schematicConnexionErrors]
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
           var hasError = false
           var hasWarning = self_unplacedSymbols.count > 0

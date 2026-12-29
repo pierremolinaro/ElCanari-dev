@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_componentsPlacedInBoard (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mComponents_mNameIndex : [any ComponentInProject_mNameIndex],
        _ self_mComponents_componentIsPlacedInBoard : [any ComponentInProject_componentIsPlacedInBoard]
 ) -> StringTagArray {
+
 //--- START OF USER ZONE 2
         var result = [StringTag] ()
         for idx in 0 ..< self_mComponents_componentIsPlacedInBoard.count {

@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_componentName (
        _ self_mNamePrefix : String,                         
        _ self_mNameIndex : Int
 ) -> String {
+
 //--- START OF USER ZONE 2
         return "\(self_mNamePrefix)\(self_mNameIndex)"
 //--- END OF USER ZONE 2

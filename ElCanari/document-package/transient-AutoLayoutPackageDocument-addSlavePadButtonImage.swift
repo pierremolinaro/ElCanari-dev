@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutPackageDocument_addSlavePadButtonImage (
        _ prefs_frontSidePadColor : NSColor
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
           let temporaryObject = PackageSlavePad (nil)
           if let displayShape = temporaryObject.objectDisplay {

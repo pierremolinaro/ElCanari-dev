@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_layerConfigurationString (
        _ self_layerConfiguration : LayerConfiguration
 ) -> String {
+
 //--- START OF USER ZONE 2
         switch self_layerConfiguration {
         case .twoLayers :

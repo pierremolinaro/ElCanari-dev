@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_selectedDeviceSymbolNames (
        _ self_projectDeviceController_selectedArray_all_symbolAndTypesNames : [any DeviceInProject_symbolAndTypesNames]
 ) -> TwoStringArray {
+
 //--- START OF USER ZONE 2
         var result = [TwoStrings] ()
         if self_projectDeviceController_selectedArray_all_symbolAndTypesNames.count == 1 {

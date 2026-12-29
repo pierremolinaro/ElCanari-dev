@@ -85,3 +85,4 @@ typealias EBComputedProperty_BoardShape   = EBEnumGenericComputedProperty <Board
 typealias EBPreferenceProperty_BoardShape = EBEnumPreferenceProperty <BoardShape>
 
 //--------------------------------------------------------------------------------------------------
+

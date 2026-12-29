@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutDeviceDocument_hasUnconnectedPad (
        _ root_unconnectedPads : StringArray
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return root_unconnectedPads.count > 0
 //--- END OF USER ZONE 2

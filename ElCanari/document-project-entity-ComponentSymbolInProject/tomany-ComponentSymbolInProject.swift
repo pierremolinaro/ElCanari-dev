@@ -1065,3 +1065,4 @@ class StoredArrayOf_ComponentSymbolInProject : StandAloneArrayOf_ComponentSymbol
 
 //--------------------------------------------------------------------------------------------------
 
+

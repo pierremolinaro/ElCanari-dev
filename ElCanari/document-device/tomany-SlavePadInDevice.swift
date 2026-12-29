@@ -704,3 +704,4 @@ class StoredArrayOf_SlavePadInDevice : StandAloneArrayOf_SlavePadInDevice, EBSig
 
 //--------------------------------------------------------------------------------------------------
 
+

@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutMergerDocument_statusMessage (
        _ self_issues : CanariIssueArray,                          
        _ self_modelVersionErrorMessage : String
 ) -> String {
+
 //--- START OF USER ZONE 2
         var s = ""
         if !self_modelVersionErrorMessage.isEmpty {

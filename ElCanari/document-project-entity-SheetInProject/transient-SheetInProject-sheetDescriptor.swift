@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SheetInProject_sheetDescriptor (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mRoot_sheetIndexes : IntArray?,             
        _ self_address : Int
 ) -> SchematicSheetDescriptor {
+
 //--- START OF USER ZONE 2
         let geometry = self_mRoot_sheetGeometry!
         let sheetIndex = 1 + (self_mRoot_sheetIndexes?.firstIndex (of: self_address) ?? -1)

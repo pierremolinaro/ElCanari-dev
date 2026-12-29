@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_segmentedControlNetListIssueImage (
        _ self_netWarningCount : Int
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
           return (self_netWarningCount > 0)
             ? NSImage.statusWarning

@@ -93,3 +93,4 @@ typealias EBComputedProperty_BorderCurveShape   = EBEnumGenericComputedProperty 
 typealias EBPreferenceProperty_BorderCurveShape = EBEnumPreferenceProperty <BorderCurveShape>
 
 //--------------------------------------------------------------------------------------------------
+

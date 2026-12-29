@@ -10,7 +10,6 @@ import CanariGeometry
 //--- START OF USER ZONE 1
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_FontCharacter_segmentArrayForDrawing (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_segments_x2 : [any SegmentForFontCharacter_x2],   
        _ self_segments_y2 : [any SegmentForFontCharacter_y2]
 ) -> CharacterSegmentList {
+
 //--- START OF USER ZONE 2
       var result = [FontCharacterSegment] ()
       var idx = 0

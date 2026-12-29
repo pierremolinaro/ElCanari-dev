@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_fileSystemFontLibraryStatusImage (
        _ self_mFonts_mFileSystemStatusRequiresAttentionForFontInProject : [any FontInProject_mFileSystemStatusRequiresAttentionForFontInProject]
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
          var result = false
          var idx = 0

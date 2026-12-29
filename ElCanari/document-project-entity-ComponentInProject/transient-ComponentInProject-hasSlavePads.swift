@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_hasSlavePads (
        _ self_packagePadDictionary : PackageMasterPadDictionary
 ) -> Bool {
+
 //--- START OF USER ZONE 2
        for (_, masterPad) in self_packagePadDictionary {
          if masterPad.slavePads.count > 0 {

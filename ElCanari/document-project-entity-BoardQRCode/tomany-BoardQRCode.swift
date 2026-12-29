@@ -789,3 +789,4 @@ final class TransientArrayOfSuperOf_BoardQRCode <SUPER : EBManagedObject> : Read
 
 //--------------------------------------------------------------------------------------------------
 
+

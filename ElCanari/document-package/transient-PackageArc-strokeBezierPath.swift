@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageArc_strokeBezierPath (
@@ -25,6 +24,7 @@ import CanariGeometry
        _ self_startTangent : CanariLength,             
        _ self_endTangent : CanariLength
 ) -> BezierPath {
+
 //--- START OF USER ZONE 2
   let bp = BezierPath (
     arcWithTangentFromCenter: CanariPoint (x: self_xCenter, y: self_yCenter),

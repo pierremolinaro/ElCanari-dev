@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_actualPadDiameter (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mUsesCustomPadDiameter : Bool,                
        _ self_mCustomPadDiameter : CanariLength
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
         return self_mUsesCustomPadDiameter ? self_mCustomPadDiameter : self_viaDefaultPadDiameter
 //--- END OF USER ZONE 2

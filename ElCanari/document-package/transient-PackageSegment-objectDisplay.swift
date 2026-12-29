@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageSegment_objectDisplay (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ prefs_packageColor : NSColor,                  
        _ prefs_packageDrawingWidthMultipliedByTen : Int
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
   var bp = BezierPath ()
   bp.append (self_strokeBezierPath)

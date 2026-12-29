@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerRoot_hasInnerElements (
        _ self_mArtwork_hasInnerElements : Bool?
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return self_mArtwork_hasInnerElements ?? false
 //--- END OF USER ZONE 2

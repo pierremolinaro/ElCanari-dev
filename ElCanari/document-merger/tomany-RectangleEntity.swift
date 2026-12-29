@@ -574,3 +574,4 @@ class StoredArrayOf_RectangleEntity : StandAloneArrayOf_RectangleEntity, EBSigna
 
 //--------------------------------------------------------------------------------------------------
 
+

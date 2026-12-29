@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SheetInProject_schematicIssues (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mObjects_wires : [any SchematicObject_wires],
        _ prefs_symbolDrawingWidthMultipliedByTenForSchematic : Int
 ) -> GraphicViewTooltipArray {
+
 //--- START OF USER ZONE 2
       //--- Point dictionary
         var pointDictionary = [CanariPoint : [SchematicPointStatus]] ()

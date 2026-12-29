@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceInProject_versionString (
        _ self_mDeviceVersion : Int
 ) -> String {
+
 //--- START OF USER ZONE 2
         return (self_mDeviceVersion > 0) ? "\(self_mDeviceVersion)" : "—"
 //--- END OF USER ZONE 2

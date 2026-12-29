@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ComponentInProject_objectDisplay (
@@ -53,6 +52,7 @@ import CanariGeometry
        _ self_mComponentValue : String,                     
        _ self_mDevice_pinPadAssignments : ThreeStringArray?
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let padDisplayAttributes : [NSAttributedString.Key : Any]?
         if self_BoardObject_displayPadNumbersForBoard {

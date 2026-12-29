@@ -599,3 +599,4 @@ class StoredArrayOf_PackageModelImageDoublePoint : StandAloneArrayOf_PackageMode
 
 //--------------------------------------------------------------------------------------------------
 
+

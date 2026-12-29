@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageRoot_secondPointY (
        _ self_mModelImageFirstPointY : CanariLength,
        _ self_mModelImageSecondPointDy : CanariLength
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
         return self_mModelImageFirstPointY + self_mModelImageSecondPointDy
 //--- END OF USER ZONE 2

@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutMergerDocument_issues (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ root_verticalSeparator : CanariLength,            
        _ root_boardInstances_instanceRect : [any MergerBoardInstance_instanceRect]
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
       var array = [CanariIssue] ()
     //-------------------- Check for instance intersection

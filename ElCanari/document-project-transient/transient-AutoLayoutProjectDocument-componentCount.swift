@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_componentCount (
        _ root_mComponents_count : Int
 ) -> String {
+
 //--- START OF USER ZONE 2
         if root_mComponents_count == 0 {
           return "No Component"

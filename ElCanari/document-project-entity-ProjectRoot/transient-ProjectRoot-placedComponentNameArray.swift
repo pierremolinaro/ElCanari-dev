@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_placedComponentNameArray (
        _ self_mComponents_componentName : [any ComponentInProject_componentName],
        _ self_mComponents_componentIsPlacedInBoard : [any ComponentInProject_componentIsPlacedInBoard]
 ) -> StringArray {
+
 //--- START OF USER ZONE 2
         var result = StringArray ()
         var idx = 0

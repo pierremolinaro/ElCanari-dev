@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ArtworkFileGenerationParameters_emptyFileExtensionImage (
        _ self_fileExtension : String
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
          return self_fileExtension.isEmpty ? NSImage.statusError : NSImage ()
 //--- END OF USER ZONE 2

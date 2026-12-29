@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ArtworkRoot_signatureForERCChecking (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_minValueForBoardLimitWidth : CanariLength,       
        _ self_minValueForPHDinEBUnit : CanariLength
 ) -> UInt32 {
+
 //--- START OF USER ZONE 2
         var crc : UInt32 = 0
         crc.accumulate (u32: self_minPPTPTTTW.ebHashValue ())

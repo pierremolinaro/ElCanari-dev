@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardRestrictRectangle_signatureForERCChecking (
@@ -27,6 +26,7 @@ import CanariGeometry
        _ self_mIsInInner4Layer : Bool,                                    
        _ self_mAllowPadsInside : Bool
 ) -> UInt32 {
+
 //--- START OF USER ZONE 2
         var crc : UInt32 = 0
         crc.accumulate (u32: self_mX.ebHashValue ())

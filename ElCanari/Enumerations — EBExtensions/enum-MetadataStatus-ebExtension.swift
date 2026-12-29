@@ -85,3 +85,4 @@ typealias EBComputedProperty_MetadataStatus   = EBEnumGenericComputedProperty <M
 typealias EBPreferenceProperty_MetadataStatus = EBEnumPreferenceProperty <MetadataStatus>
 
 //--------------------------------------------------------------------------------------------------
+

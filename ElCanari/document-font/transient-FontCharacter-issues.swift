@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_FontCharacter_issues (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mWarnsWhenAdvanceIsZero : Bool,   
        _ self_segments_count : Int
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
   var issues = [CanariIssue] ()
   if (self_advance == 0) && self_mWarnsWhenAdvanceIsZero {

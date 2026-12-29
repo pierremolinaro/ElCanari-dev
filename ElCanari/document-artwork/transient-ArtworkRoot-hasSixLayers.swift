@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ArtworkRoot_hasSixLayers (
        _ self_layerConfiguration : LayerConfiguration
 ) -> Bool {
+
 //--- START OF USER ZONE 2
          return self_layerConfiguration == .sixLayers
 //--- END OF USER ZONE 2

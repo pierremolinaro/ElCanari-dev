@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardModel_frontPadsBezierPaths (
        _ self_frontPadArray : MergerPadArray
 ) -> BezierPathArray {
+
 //--- START OF USER ZONE 2
   return self_frontPadArray.buildBezierPaths ()
 //--- END OF USER ZONE 2

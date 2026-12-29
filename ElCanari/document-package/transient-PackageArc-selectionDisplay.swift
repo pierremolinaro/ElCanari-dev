@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageArc_selectionDisplay (
@@ -27,6 +26,7 @@ import CanariGeometry
        _ self_pathIsClosed : Bool,                     
        _ self_PackageObject_knobSize : Double
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
     let center = CanariPoint (x: self_xCenter, y: self_yCenter)
     let radius = self_radius

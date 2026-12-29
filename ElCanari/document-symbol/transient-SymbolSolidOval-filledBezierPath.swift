@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolSolidOval_filledBezierPath (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_width : CanariLength,                         
        _ self_height : CanariLength
 ) -> NSBezierPath {
+
 //--- START OF USER ZONE 2
   let r = CanariRect (
     left: self_x,

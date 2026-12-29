@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerBoardInstance_objectDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ self_instanceRotation : QuadrantRotation,           
        _ self_myModel_imageForInstances : EBShape?
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let modeImage = self_myModel_imageForInstances!
         let width  = self_myModel_modelWidth!

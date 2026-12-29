@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutMergerDocument_statusImage (
        _ self_issues : CanariIssueArray,                        
        _ self_modelVersionErrorMessage : String
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
           if (self_issues.count == 0) && self_modelVersionErrorMessage.isEmpty {
             return NSImage (named: okStatusImageName)!

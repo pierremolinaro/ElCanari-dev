@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BorderCurve_descriptor (
@@ -26,6 +25,7 @@ import CanariGeometry
        _ self_mCPY2 : CanariLength,               
        _ self_mShape : BorderCurveShape
 ) -> BorderCurveDescriptor {
+
 //--- START OF USER ZONE 2
     return BorderCurveDescriptor (
       p1: CanariPoint (x: self_mX, y: self_mY),

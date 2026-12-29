@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardQRCode_qrCodeDescriptor (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_mCorrectionLevel : QRCodeCorrectionLevel, 
        _ self_mDrawFrame : Bool
 ) -> QRCodeDescriptor {
+
 //--- START OF USER ZONE 2
         let correctionLevel : CIQRCodeDescriptor.ErrorCorrectionLevel
         switch self_mCorrectionLevel {

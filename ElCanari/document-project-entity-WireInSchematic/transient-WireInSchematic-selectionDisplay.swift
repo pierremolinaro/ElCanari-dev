@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_WireInSchematic_selectionDisplay (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mP2_location : CanariPoint?,                  
        _ self_mP2_canMove : Bool?
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let p1 = (self_mP1_location ?? .zero)
         let p2 = self_mP2_location ?? CanariPoint (x: WIRE_DEFAULT_SIZE_ON_DRAG_AND_DROP, y: WIRE_DEFAULT_SIZE_ON_DRAG_AND_DROP)

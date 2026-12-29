@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SheetInProject_issues (
        _ self_schematicIssues : GraphicViewTooltipArray
 ) -> CanariIssueArray {
+
 //--- START OF USER ZONE 2
         var issueArray = CanariIssueArray ()
         for schematicIssue in self_schematicIssues {

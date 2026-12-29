@@ -704,3 +704,4 @@ class StoredArrayOf_SymbolPinTypeInDevice : StandAloneArrayOf_SymbolPinTypeInDev
 
 //--------------------------------------------------------------------------------------------------
 
+

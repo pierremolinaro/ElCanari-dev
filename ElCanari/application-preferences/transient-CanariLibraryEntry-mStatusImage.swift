@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_CanariLibraryEntry_mStatusImage (
        _ self_mPath : String
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
   let fm = FileManager ()
   let possibleImage : NSImage = fm.fileExists (atPath: self_mPath)

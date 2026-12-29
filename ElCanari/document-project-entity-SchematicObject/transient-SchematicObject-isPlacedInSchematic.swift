@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SchematicObject_isPlacedInSchematic (
        _ self_mSheet_none : Bool
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         return !self_mSheet_none
 //--- END OF USER ZONE 2

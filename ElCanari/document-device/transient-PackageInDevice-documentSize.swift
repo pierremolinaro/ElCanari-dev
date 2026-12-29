@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackageInDevice_documentSize (
        _ self_mFileData : Data
 ) -> Int {
+
 //--- START OF USER ZONE 2
        return self_mFileData.count
 //--- END OF USER ZONE 2

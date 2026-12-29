@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_Preferences_mValueRevealInFinder_symbols (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_additionnalLibraryArray_mUses : [any CanariLibraryEntry_mUses],
        _ self_additionnalLibraryArray_mPath : [any CanariLibraryEntry_mPath]
 ) -> StringArray {
+
 //--- START OF USER ZONE 2
   var items = StringArray ()
 //  if self_2E_usesSystemLibrary_0 {

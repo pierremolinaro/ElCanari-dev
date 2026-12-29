@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolInstanceInDevice_objectDisplay (
@@ -25,6 +24,7 @@ import CanariGeometry
        _ prefs_symbolDrawingWidthMultipliedByTen : Int,         
        _ prefs_symbolColor : NSColor
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
        var shape = EBShape ()
        if let strokeBezierPath = self_mType_mStrokeBezierPath,

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolPinInstanceInDevice_pinName (
        _ self_mType_mName : String?
 ) -> String {
+
 //--- START OF USER ZONE 2
         return self_mType_mName ?? "?"
 //--- END OF USER ZONE 2

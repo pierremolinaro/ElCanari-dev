@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_CommentInSchematic_objectDisplay (
@@ -26,6 +25,7 @@ import CanariGeometry
        _ self_mX : CanariLength,                            
        _ self_mY : CanariLength
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         let s = CGFloat (self_mSize)
         let font = self_mBold ? NSFont.boldSystemFont (ofSize: s) : NSFont.systemFont (ofSize: s)

@@ -644,3 +644,4 @@ class StoredArrayOf_DeviceMasterPadInProject : StandAloneArrayOf_DeviceMasterPad
 
 //--------------------------------------------------------------------------------------------------
 
+

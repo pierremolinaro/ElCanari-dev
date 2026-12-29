@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackagePad_padNameForDisplay (
@@ -19,6 +18,7 @@ import CanariGeometry
        _ self_zone_zoneName : String?,                  
        _ self_zone_displayZoneNameWithPadNumbers : Bool?
 ) -> String {
+
 //--- START OF USER ZONE 2
     var padString = ""
     if (self_padNumber > 0) && (self_padNumber < VERY_LARGE_PAD_NUMBER) {

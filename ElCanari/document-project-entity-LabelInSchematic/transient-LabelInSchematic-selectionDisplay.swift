@@ -12,7 +12,6 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_LabelInSchematic_selectionDisplay (
@@ -22,6 +21,7 @@ import CanariGeometry
        _ prefs_pinNameFont : NSFont,                         
        _ self_mOrientation : QuadrantRotation
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var shape = EBShape ()
         if let p = self_mPoint_location {

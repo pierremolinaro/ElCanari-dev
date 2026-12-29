@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerRoot_modelNames (
        _ self_boardModels_name : [any BoardModel_name],
        _ self_boardModels : [AnyObject]
 ) -> StringTagArray {
+
 //--- START OF USER ZONE 2
   var array = StringTagArray ()
   var idx = 0

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_fontNameArray (
        _ self_mFonts_mFontName : [any FontInProject_mFontName]
 ) -> StringArray {
+
 //--- START OF USER ZONE 2
         var result = StringArray ()
         for object in self_mFonts_mFontName {

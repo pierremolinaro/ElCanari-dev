@@ -12,12 +12,12 @@ import CanariGeometry
 import CanariGeometry
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_LabelInSchematic_location (
        _ self_mPoint_location : CanariPoint?
 ) -> CanariPoint {
+
 //--- START OF USER ZONE 2
         return self_mPoint_location!
 //--- END OF USER ZONE 2

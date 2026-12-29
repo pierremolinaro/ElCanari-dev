@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_canRemoveSelectedDevices (
        _ self_projectDeviceController_selectedArray_all_canRemove : [any DeviceInProject_canRemove]
 ) -> Bool {
+
 //--- START OF USER ZONE 2
         if self_projectDeviceController_selectedArray_all_canRemove.count == 0 {
           return false

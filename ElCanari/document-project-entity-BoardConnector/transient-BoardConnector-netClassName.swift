@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_netClassName (
        _ self_mTracksP1_netClassName : [any BoardTrack_netClassName],
        _ self_mTracksP2_netClassName : [any BoardTrack_netClassName]
 ) -> String {
+
 //--- START OF USER ZONE 2
         var names = Set <String> ()
         for track in self_mTracksP1_netClassName {

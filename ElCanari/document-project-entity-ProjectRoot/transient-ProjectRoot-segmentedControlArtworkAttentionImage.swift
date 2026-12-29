@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_ProjectRoot_segmentedControlArtworkAttentionImage (
        _ self_mArtworkFileSystemLibraryRequiresAttention : Bool
 ) -> NSImage {
+
 //--- START OF USER ZONE 2
       return self_mArtworkFileSystemLibraryRequiresAttention ? NSImage.statusWarning : NSImage ()
 //--- END OF USER ZONE 2

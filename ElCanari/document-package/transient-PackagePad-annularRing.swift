@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_PackagePad_annularRing (
@@ -20,6 +19,7 @@ import CanariGeometry
        _ self_holeWidth : CanariLength,           
        _ self_holeHeight : CanariLength
 ) -> CanariLength {
+
 //--- START OF USER ZONE 2
     let h = (self_height - self_holeHeight)
     let w = (self_width - self_holeWidth)

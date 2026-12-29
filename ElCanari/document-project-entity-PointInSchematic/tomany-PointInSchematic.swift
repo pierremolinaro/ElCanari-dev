@@ -844,3 +844,4 @@ class StoredArrayOf_PointInSchematic : StandAloneArrayOf_PointInSchematic, EBSig
 
 //--------------------------------------------------------------------------------------------------
 
+

@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardImage_boardOriginalImageWidth (
        _ self_boardImageCodeDescriptor : BoardImageDescriptor
 ) -> String {
+
 //--- START OF USER ZONE 2
         return "\(self_boardImageCodeDescriptor.originalImageWidth) pixels"
 //--- END OF USER ZONE 2

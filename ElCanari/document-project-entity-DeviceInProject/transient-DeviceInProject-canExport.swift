@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceInProject_canExport (
        _ self_mDeviceFileData : Data
 ) -> Bool {
+
 //--- START OF USER ZONE 2
          return self_mDeviceFileData.count > 0
 //--- END OF USER ZONE 2

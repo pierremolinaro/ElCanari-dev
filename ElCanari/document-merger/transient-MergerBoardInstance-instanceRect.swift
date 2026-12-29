@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_MergerBoardInstance_instanceRect (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_myModel_modelHeight : CanariLength?,          
        _ self_instanceRotation : QuadrantRotation
 ) -> CanariRect {
+
 //--- START OF USER ZONE 2
   switch self_instanceRotation {
   case .rotation0, .rotation180 :

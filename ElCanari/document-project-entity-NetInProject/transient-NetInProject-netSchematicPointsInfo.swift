@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_NetInProject_netSchematicPointsInfo (
        _ self_mPoints_netInfoForPoint : [any PointInSchematic_netInfoForPoint]
 ) -> NetInfoPointArray {
+
 //--- START OF USER ZONE 2
         var pointArray = NetInfoPointArray ()
         for point in self_mPoints_netInfoForPoint {

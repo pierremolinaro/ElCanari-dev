@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceRoot_inconsistentPackagePadNameSetsMessage (
        _ self_mPackages_padNameSet : [any PackageInDevice_padNameSet],      
        _ self_mPackages_mName : [any PackageInDevice_mName]
 ) -> String {
+
 //--- START OF USER ZONE 2
    var message = [String] ()
    if self_mPackages_mName.count > 1 {

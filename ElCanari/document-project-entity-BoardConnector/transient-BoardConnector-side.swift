@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_BoardConnector_side (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mTracksP1_mSide : [any BoardTrack_mSide],
        _ self_mTracksP2_mSide : [any BoardTrack_mSide]
 ) -> ConnectorSide {
+
 //--- START OF USER ZONE 2
         var padSideSet = Set <TrackSide> ()
 //        var frontSide = false

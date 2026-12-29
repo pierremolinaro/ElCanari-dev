@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutFontDocument_statusTitle (
        _ root_issues : CanariIssueArray
 ) -> String {
+
 //--- START OF USER ZONE 2
         if root_issues.count == 0 {
           return ""

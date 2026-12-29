@@ -1615,3 +1615,4 @@ class StoredArrayOf_ArtworkFileGenerationParameters : StandAloneArrayOf_ArtworkF
 
 //--------------------------------------------------------------------------------------------------
 
+

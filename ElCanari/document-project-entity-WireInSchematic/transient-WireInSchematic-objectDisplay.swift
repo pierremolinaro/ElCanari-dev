@@ -11,7 +11,6 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_WireInSchematic_objectDisplay (
@@ -21,6 +20,7 @@ import CanariGeometry
        _ self_mP1_location : CanariPoint?,               
        _ self_mP2_location : CanariPoint?
 ) -> EBShape {
+
 //--- START OF USER ZONE 2
         var shape = EBShape ()
         if let p1 = self_mP1_location, let p2 = self_mP2_location {

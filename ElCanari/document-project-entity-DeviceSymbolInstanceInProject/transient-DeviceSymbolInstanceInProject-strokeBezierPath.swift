@@ -11,13 +11,13 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_DeviceSymbolInstanceInProject_strokeBezierPath (
        _ self_mSymbolType_mStrokeBezierPath : NSBezierPath?,              
        _ prefs_symbolDrawingWidthMultipliedByTenForSchematic : Int
 ) -> NSBezierPath {
+
 //--- START OF USER ZONE 2
         let bp = NSBezierPath ()
         if let strokeBezierPath = self_mSymbolType_mStrokeBezierPath {

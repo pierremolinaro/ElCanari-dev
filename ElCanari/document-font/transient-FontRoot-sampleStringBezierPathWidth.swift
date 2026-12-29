@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_FontRoot_sampleStringBezierPathWidth (
        _ self_sampleStringBezierPath : NSBezierPath
 ) -> String {
+
 //--- START OF USER ZONE 2
   return self_sampleStringBezierPath.isEmpty ? "—" : "\(unsafe String (format: "%.2f", self_sampleStringBezierPath.bounds.width))"
 //--- END OF USER ZONE 2

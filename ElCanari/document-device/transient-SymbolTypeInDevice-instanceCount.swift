@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_SymbolTypeInDevice_instanceCount (
        _ self_mInstances_count : Int
 ) -> Int {
+
 //--- START OF USER ZONE 2
         return self_mInstances_count
 //--- END OF USER ZONE 2

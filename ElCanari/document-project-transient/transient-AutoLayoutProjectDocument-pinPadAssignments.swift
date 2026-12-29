@@ -11,12 +11,12 @@ import CanariGeometry
 
 
 //--- END OF USER ZONE 1
-
 //--------------------------------------------------------------------------------------------------
 
 @MainActor func transient_AutoLayoutProjectDocument_pinPadAssignments (
        _ self_projectDeviceController_selectedArray_all_pinPadAssignments : [any DeviceInProject_pinPadAssignments]
 ) -> ThreeStringArray {
+
 //--- START OF USER ZONE 2
         if self_projectDeviceController_selectedArray_all_pinPadAssignments.count == 1 {
           return self_projectDeviceController_selectedArray_all_pinPadAssignments [0].pinPadAssignments ?? []
